@@ -1,0 +1,2008 @@
+Contig Id,Gene Id,Length,Start,Stop,Strand,Best BLAST hit id,predicted function,predicted taxonomy,Best BLAST hit bitscore,PFAM affiliation
+4740_ETNP_6_85_revised_C6641757_1__length=886,,,,,,,,,,
+,gene_1-partial,198,1,199,-,-,hypothetical protein,-,-,- -
+,gene_2,245,200,445,-,YP_008059349.1,putative thioredoxin,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HGTV-1",59.3,PF00085.15 Thioredoxin
+,gene_3,230,522,752,-,-,hypothetical protein,-,-,- -
+,gene_4-partial,137,749,886,-,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6659153_1__length=931,,,,,,,,,,
+,gene_1,482,18,500,-,YP_008059280.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HGTV-1",67,- -
+,gene_2,290,497,787,-,-,hypothetical protein,-,-,- -
+,gene_3-partial,155,774,929,-,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6721519_1__length=118,,,,,,,,,,
+,gene_1,206,3,209,-,-,hypothetical protein,-,-,- -
+,gene_2,365,209,574,-,-,hypothetical protein,-,-,- -
+,gene_3,122,624,746,-,-,hypothetical protein,-,-,- -
+,gene_4-partial,428,752,1180,-,YP_008060355.1,putative tail tube,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HHTV-2",54.7,PB001711 Pfam-B_1711
+4740_ETNP_6_85_revised_C6730295_1__length=123,,,,,,,,,,
+,gene_1-partial,431,3,434,+,YP_007379025.1,putative major capsid protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HVTV-1",50.8,- -
+,gene_2,218,515,733,+,-,hypothetical protein,-,-,- -
+,gene_3,389,730,1119,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6781172_1__length=175,,,,,,,,,,
+,gene_1-partial,782,3,785,+,-,hypothetical protein,-,-,- -
+,gene_2,386,803,1189,+,YP_008060356.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HHTV-2",50.4,- -
+,gene_3,212,1198,1410,+,-,hypothetical protein,-,-,- -
+,gene_4-partial,324,1426,1750,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6782260_1__length=176,,,,,,,,,,
+,gene_1-partial,199,1,200,-,YP_008059113.1,putative QueE,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-5",56.6,- -
+,gene_2,806,238,1044,-,YP_007676318.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses Micromonas pusilla virus 12T",234,PF13847.1 Methyltransf_31
+,gene_3,539,1011,1550,-,YP_007673427.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Siphoviridae unclassified Siphoviridae Cellulophaga phage phiST",61.2,PF00156.22 Pribosyltran
+,gene_4-partial,227,1540,1767,-,YP_007005116.1,putative 6-pyruvoyl-tetrahydropterin synthase,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Campylobacter phage CP21",54.7,PF01242.14 PTPS
+4740_ETNP_6_85_revised_C6784544_1__length=180,,,,,,,,,,
+,gene_1-partial,59,2,61,+,-,hypothetical protein,-,-,- -
+,gene_2,128,95,223,+,-,hypothetical protein,-,-,- -
+,gene_3,182,324,506,+,YP_009042673.1,hypothetical protein,Viruses unclassified phages Enterococcus phage IME-EFm1,55.1,PF00462.19 Glutaredoxin
+,gene_4,440,525,965,+,-,hypothetical protein,-,-,- -
+,gene_5-partial,837,971,1808,+,YP_008059666.1,putative portal protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-1",77.8,- -
+4740_ETNP_6_85_revised_C6785152_1__length=182,,,,,,,,,,
+,gene_1-partial,86,3,89,+,-,hypothetical protein,-,-,- -
+,gene_2,719,100,819,+,-,hypothetical protein,-,-,- -
+,gene_3,437,821,1258,+,YP_006383810.1,putative dUTP diphosphatase,Viruses unclassified phages Acinetobacter bacteriophage AP22,128,PF00692.14 dUTPase
+,gene_4-partial,555,1265,1820,+,YP_008059651.1,putative replication factor C small subunit,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-1",162,PF00004.24 AAA
+4740_ETNP_6_85_revised_C6786402_1__length=184,,,,,,,,,,
+,gene_1,566,50,616,-,YP_008059213.1,putative terminase large subunit,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HGTV-1",83.2,- -
+,gene_2,746,613,1359,-,YP_008059213.1,putative terminase large subunit,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HGTV-1",127,PF03237.10 Terminase_6
+,gene_3,335,1325,1660,-,-,hypothetical protein,-,-,- -
+,gene_4-partial,188,1653,1841,-,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6789508_1__length=190,,,,,,,,,,
+,gene_1-partial,1107,1,1108,-,YP_008059213.1,putative terminase large subunit,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HGTV-1",63.9,PF03237.10 Terminase_6
+,gene_2,350,1053,1403,-,-,hypothetical protein,-,-,- -
+,gene_3,299,1400,1699,-,-,hypothetical protein,-,-,- -
+,gene_4,182,1710,1892,-,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6789852_1__length=191,,,,,,,,,,
+,gene_1-partial,133,1,134,-,-,hypothetical protein,-,-,PF02229.11 PC4
+,gene_2,275,106,381,-,-,hypothetical protein,-,-,PF09723.5 CxxC_CxxC_SSSS
+,gene_3,371,381,752,-,-,hypothetical protein,-,-,- -
+,gene_4,215,727,942,-,-,hypothetical protein,-,-,- -
+,gene_5,182,973,1155,-,-,hypothetical protein,-,-,PB014576 Pfam-B_14576
+,gene_6,245,1171,1416,-,YP_008059349.1,putative thioredoxin,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HGTV-1",63.9,PF00085.15 Thioredoxin
+,gene_7,227,1418,1645,-,-,hypothetical protein,-,-,- -
+,gene_8-partial,266,1648,1914,-,YP_006989097.1,putative HNH endonuclease,"Viruses dsDNA viruses, no RNA stage Caudovirales Siphoviridae unclassified Siphoviridae Caulobacter phage CcrRogue",56.2,PF01844.18 HNH
+4740_ETNP_6_85_revised_C6791518_1__length=195,,,,,,,,,,
+,gene_1,611,70,681,+,-,hypothetical protein,-,-,PF13759.1 2OG-FeII_Oxy_5
+,gene_2,545,674,1219,+,YP_004324413.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales unclassified Caudovirales Prochlorococcus phage Syn1",59.7,PF13640.1 2OG-FeII_Oxy_3
+,gene_3,686,1209,1895,+,YP_007379119.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HSTV-2",117,- -
+,gene_4-partial,60,1892,1952,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6793358_1__length=199,,,,,,,,,,
+,gene_1-partial,135,1,136,-,-,hypothetical protein,-,-,- -
+,gene_2,1109,133,1242,-,YP_656462.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae Tevenvirinae T4likevirus Aeromonas phage 25",163,PF03275.8 GLF
+,gene_3,758,1235,1993,-,YP_008060331.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HHTV-2",89.7,- -
+4740_ETNP_6_85_revised_C6793906_1__length=200,,,,,,,,,,
+,gene_1-partial,322,1,323,-,-,hypothetical protein,-,-,- -
+,gene_2,1148,346,1494,-,YP_008059160.1,putative major capsid protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-5",127,- -
+,gene_3,494,1497,1991,-,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6795072_1__length=203,,,,,,,,,,
+,gene_1,119,31,150,+,-,hypothetical protein,-,-,- -
+,gene_2,329,143,472,+,-,hypothetical protein,-,-,- -
+,gene_3-partial,1474,564,2038,+,YP_008059148.1,putative portal protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-5",172,PF04860.7 Phage_portal
+4740_ETNP_6_85_revised_C6796853_1__length=208,,,,,,,,,,
+,gene_1-partial,485,2,487,+,YP_007674869.1,putative PhoH family protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses Ostreococcus lucimarinus virus OlV5",107,PF02562.11 PhoH
+,gene_2,191,470,661,-,-,hypothetical protein,-,-,- -
+,gene_3,758,666,1424,-,-,hypothetical protein,-,-,PF13521.1 AAA_28
+,gene_4,635,1445,2080,-,YP_007378978.1,putative radical SAM family-like protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HVTV-1",117,PF13394.1 Fer4_14
+4740_ETNP_6_85_revised_C6798165_1__length=212,,,,,,,,,,
+,gene_1-partial,227,3,230,+,-,hypothetical protein,-,-,- -
+,gene_2,146,280,426,+,-,hypothetical protein,-,-,- -
+,gene_3,134,423,557,+,-,hypothetical protein,-,-,- -
+,gene_4,179,560,739,+,-,hypothetical protein,-,-,- -
+,gene_5,269,741,1010,+,-,hypothetical protein,-,-,- -
+,gene_6,335,1014,1349,+,-,hypothetical protein,-,-,- -
+,gene_7-partial,814,1312,2126,+,YP_008059213.1,putative terminase large subunit,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HGTV-1",50.8,PF03354.10 Terminase_1
+4740_ETNP_6_85_revised_C6798323_1__length=213,,,,,,,,,,
+,gene_1,245,63,308,+,-,hypothetical protein,-,-,- -
+,gene_2,407,460,867,+,YP_007378987.1,putative 7-cyano-7-deazaguanine reductase,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HVTV-1",60.8,PF01227.17 GTP_cyclohydroI
+,gene_3,242,978,1220,+,YP_008130136.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Prochlorococcus phage P-SSM3",54.3,- -
+,gene_4,524,1213,1737,+,YP_004324238.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Synechococcus phage S-SSM7",90.9,PF01467.21 CTP_transf_2
+,gene_5-partial,357,1773,2130,+,YP_007675954.1,putative PhoH family protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA phages Vibrio phage PWH3a-P1",53.5,PF13638.1 PIN_4
+4740_ETNP_6_85_revised_C6798789_1__length=214,,,,,,,,,,
+,gene_1-partial,406,1,407,-,-,hypothetical protein,-,-,- -
+,gene_2,362,358,720,-,-,hypothetical protein,-,-,- -
+,gene_3,1367,757,2124,-,YP_008059673.1,putative major capsid protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-1",99.8,- -
+4740_ETNP_6_85_revised_C6799539_1__length=216,,,,,,,,,,
+,gene_1-partial,354,1,355,-,-,hypothetical protein,-,-,- -
+,gene_2,782,358,1140,-,NP_861657.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HF1",114,- -
+,gene_3,275,1127,1402,-,-,hypothetical protein,-,-,- -
+,gene_4,662,1395,2057,-,YP_004324879.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Prochlorococcus phage P-SSM7",71.6,PF13759.1 2OG-FeII_Oxy_5
+4740_ETNP_6_85_revised_C6800753_1__length=220,,,,,,,,,,
+,gene_1-partial,573,1,574,-,YP_008059682.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-1",66.2,- -
+,gene_2,452,607,1059,-,-,hypothetical protein,-,-,- -
+,gene_3,446,1056,1502,-,-,hypothetical protein,-,-,- -
+,gene_4,635,1505,2140,-,YP_008059678.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-1",80.1,- -
+4740_ETNP_6_85_revised_C6801219_1__length=222,,,,,,,,,,
+,gene_1,164,235,399,+,-,hypothetical protein,-,-,- -
+,gene_2,230,396,626,+,-,hypothetical protein,-,-,- -
+,gene_3,197,623,820,+,-,hypothetical protein,-,-,- -
+,gene_4,161,804,965,+,-,hypothetical protein,-,-,- -
+,gene_5,314,962,1276,+,-,hypothetical protein,-,-,- -
+,gene_6,158,1353,1511,+,-,hypothetical protein,-,-,- -
+,gene_7,245,1508,1753,+,YP_008059349.1,putative thioredoxin,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HGTV-1",64.3,PF00085.15 Thioredoxin
+,gene_8,344,1753,2097,+,-,hypothetical protein,-,-,- -
+,gene_9-partial,123,2100,2223,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6801727_1__length=224,,,,,,,,,,
+,gene_1-partial,557,1,558,-,-,hypothetical protein,-,-,- -
+,gene_2,446,558,1004,-,-,hypothetical protein,-,-,- -
+,gene_3,365,994,1359,-,-,hypothetical protein,-,-,- -
+,gene_4-partial,869,1369,2238,-,YP_008059213.1,putative terminase large subunit,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HGTV-1",126,PF03237.10 Terminase_6
+4740_ETNP_6_85_revised_C6802305_1__length=226,,,,,,,,,,
+,gene_1-partial,155,1,156,-,-,hypothetical protein,-,-,- -
+,gene_2,380,173,553,-,-,hypothetical protein,-,-,- -
+,gene_3,371,555,926,-,-,hypothetical protein,-,-,- -
+,gene_4,338,936,1274,-,-,hypothetical protein,-,-,- -
+,gene_5,947,1313,2260,-,YP_007379017.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HVTV-1",90.5,- -
+4740_ETNP_6_85_revised_C6804161_1__length=232,,,,,,,,,,
+,gene_1-partial,911,2,913,+,YP_008059673.1,putative major capsid protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-1",151,- -
+,gene_2,470,956,1426,+,-,hypothetical protein,-,-,- -
+,gene_3,353,1480,1833,+,-,hypothetical protein,-,-,- -
+,gene_4,314,1833,2147,+,-,hypothetical protein,-,-,- -
+,gene_5,155,2164,2319,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6804645_1__length=234,,,,,,,,,,
+,gene_1-partial,653,1,654,-,-,hypothetical protein,-,-,- -
+,gene_2,446,694,1140,-,-,hypothetical protein,-,-,- -
+,gene_3,1145,1140,2285,-,YP_008059678.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-1",58.9,- -
+4740_ETNP_6_85_revised_C6804669_1__length=234,,,,,,,,,,
+,gene_1-partial,341,2,343,+,-,hypothetical protein,-,-,- -
+,gene_2,440,347,787,-,-,hypothetical protein,-,-,- -
+,gene_3,275,788,1063,-,-,hypothetical protein,-,-,- -
+,gene_4-partial,1250,1096,2346,-,YP_008059148.1,putative portal protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-5",91.3,- -
+4740_ETNP_6_85_revised_C6804819_1__length=235,,,,,,,,,,
+,gene_1-partial,246,1,247,-,-,hypothetical protein,-,-,- -
+,gene_2,377,259,636,-,-,hypothetical protein,-,-,- -
+,gene_3,1691,633,2324,-,YP_007379017.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HVTV-1",198,PF04860.7 Phage_portal
+4740_ETNP_6_85_revised_C6806719_1__length=242,,,,,,,,,,
+,gene_1,1664,2,1666,+,YP_008060355.1,putative tail tube,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HHTV-2",61.6,- -
+,gene_2,422,1706,2128,+,-,hypothetical protein,-,-,PF02037.22 SAP
+,gene_3-partial,320,2109,2429,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6806881_1__length=243,,,,,,,,,,
+,gene_1,401,6,407,+,YP_007675731.1,putative 7-cyano-7-deazaguanine reductase,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Cellulophaga phage phiSM",153,PF01227.17 GTP_cyclohydroI
+,gene_2,749,518,1267,+,YP_007675729.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Cellulophaga phage phiSM",123,PB005859 Pfam-B_5859
+,gene_3,731,1260,1991,+,-,hypothetical protein,-,-,PF02195.13 ParBc
+,gene_4-partial,420,2017,2437,+,YP_007379015.1,putative terminase large subunit,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HVTV-1",52,PF04466.8 Terminase_3
+4740_ETNP_6_85_revised_C6807471_1__length=246,,,,,,,,,,
+,gene_1-partial,323,2,325,+,-,hypothetical protein,-,-,- -
+,gene_2,758,368,1126,+,YP_007379119.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HSTV-2",87.8,- -
+,gene_3,626,1102,1728,+,YP_009008176.1,putative 2OG-Fe(II) oxygenase,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae Tevenvirinae T4likevirus unclassified T4-like viruses Synechococcus phage S-MbCM7",88.2,PF13640.1 2OG-FeII_Oxy_3
+,gene_4,533,1716,2249,+,YP_004322952.1,putative ferrochelatase,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Synechococcus phage S-SM1",87.4,PB016838 Pfam-B_16838
+,gene_5-partial,218,2246,2464,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6807765_1__length=247,,,,,,,,,,
+,gene_1-partial,716,1,717,+,YP_007379025.1,putative major capsid protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HVTV-1",68.6,- -
+,gene_2,260,788,1048,+,-,hypothetical protein,-,-,- -
+,gene_3,923,1060,1983,+,-,hypothetical protein,-,-,- -
+,gene_4-partial,484,1993,2477,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6808003_1__length=248,,,,,,,,,,
+,gene_1-partial,193,1,194,-,-,hypothetical protein,-,-,- -
+,gene_2,626,194,820,-,YP_007673450.1,putative GTP cyclohydrolase,"Viruses dsDNA viruses, no RNA stage Caudovirales Siphoviridae unclassified Siphoviridae Cellulophaga phage phiST",190,PF01227.17 GTP_cyclohydroI
+,gene_3,212,824,1036,-,-,hypothetical protein,-,-,- -
+,gene_4,308,1038,1346,-,-,hypothetical protein,-,-,PF00166.16 Cpn10
+,gene_5,812,1350,2162,-,YP_008059630.1,putative QueE,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-1",164,PF13394.1 Fer4_14
+,gene_6-partial,332,2155,2487,-,YP_007673452.1,putative 6-pyruvoyl tetrahydrobiopterin synthase,"Viruses dsDNA viruses, no RNA stage Caudovirales Siphoviridae unclassified Siphoviridae Cellulophaga phage phiST",82.8,PF01242.14 PTPS
+4740_ETNP_6_85_revised_C6808829_1__length=252,,,,,,,,,,
+,gene_1,773,33,806,+,YP_008058483.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HRTV-5",87.4,- -
+,gene_2,566,797,1363,+,YP_009008176.1,putative 2OG-Fe(II) oxygenase,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae Tevenvirinae T4likevirus unclassified T4-like viruses Synechococcus phage S-MbCM7",89.7,PF13640.1 2OG-FeII_Oxy_3
+,gene_3,539,1351,1890,+,YP_195269.1,putative Ferrochelatase,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae Tevenvirinae T4likevirus unclassified T4-like viruses Synechococcus phage S-PM2",91.7,PB016838 Pfam-B_16838
+,gene_4,227,1887,2114,+,-,hypothetical protein,-,-,- -
+,gene_5-partial,355,2171,2526,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6809661_1__length=256,,,,,,,,,,
+,gene_1-partial,308,1,309,-,-,hypothetical protein,-,-,- -
+,gene_2,224,320,544,-,-,hypothetical protein,-,-,- -
+,gene_3,1637,642,2279,-,YP_008059148.1,putative portal protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-5",201,PF04860.7 Phage_portal
+,gene_4-partial,278,2282,2560,-,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6810841_1__length=262,,,,,,,,,,
+,gene_1,632,41,673,+,YP_007677399.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Synechococcus phage S-SSM4",50.1,PF13759.1 2OG-FeII_Oxy_5
+,gene_2,686,663,1349,+,YP_007379119.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HSTV-2",114,- -
+,gene_3,533,1340,1873,+,YP_009008176.1,putative 2OG-Fe(II) oxygenase,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae Tevenvirinae T4likevirus unclassified T4-like viruses Synechococcus phage S-MbCM7",95.1,PF13640.1 2OG-FeII_Oxy_3
+,gene_4,581,1861,2442,+,YP_008125571.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Synechococcus phage S-CAM8",97.4,PB016838 Pfam-B_16838
+,gene_5-partial,191,2433,2624,-,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6811185_1__length=264,,,,,,,,,,
+,gene_1-partial,521,1,522,+,-,hypothetical protein,-,-,- -
+,gene_2,659,515,1174,+,YP_008083102.1,putative adenine methyltransferase,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HSTV-1",72,PF01555.13 N6_N4_Mtase
+,gene_3,260,1165,1425,+,-,hypothetical protein,-,-,- -
+,gene_4,719,1415,2134,+,-,hypothetical protein,-,-,- -
+,gene_5,221,2219,2440,-,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6812435_1__length=271,,,,,,,,,,
+,gene_1-partial,89,1,90,-,-,hypothetical protein,-,-,- -
+,gene_2,1115,90,1205,-,YP_007379030.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HVTV-1",60.5,- -
+,gene_3,242,1205,1447,-,-,hypothetical protein,-,-,- -
+,gene_4,359,1466,1825,-,-,hypothetical protein,-,-,- -
+,gene_5-partial,872,1839,2711,-,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6812785_1__length=273,,,,,,,,,,
+,gene_1-partial,59,2,61,+,-,hypothetical protein,-,-,- -
+,gene_2,731,58,789,-,YP_007006110.1,putative phosphate starvation-inducible protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Cyanophage S-TIM5",112,PF02562.11 PhoH
+,gene_3,755,840,1595,+,YP_007378978.1,putative radical SAM family-like protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HVTV-1",128,PF13394.1 Fer4_14
+,gene_4,758,1611,2369,+,-,hypothetical protein,-,-,PF13521.1 AAA_28
+,gene_5-partial,364,2366,2730,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6813089_1__length=274,,,,,,,,,,
+,gene_1-partial,392,3,395,+,-,hypothetical protein,-,-,- -
+,gene_2,755,431,1186,+,NP_861657.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HF1",82,- -
+,gene_3,590,1177,1767,+,YP_009008176.1,putative 2OG-Fe(II) oxygenase,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae Tevenvirinae T4likevirus unclassified T4-like viruses Synechococcus phage S-MbCM7",97.8,PF13640.1 2OG-FeII_Oxy_3
+,gene_4,527,1755,2282,+,YP_007517934.1,putative ferrochelatase,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Pelagibacter phage HTVC008M",96.3,PB016838 Pfam-B_16838
+,gene_5,233,2286,2519,+,-,hypothetical protein,-,-,- -
+,gene_6-partial,135,2612,2747,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6813379_1__length=276,,,,,,,,,,
+,gene_1-partial,86,1,87,+,-,hypothetical protein,-,-,- -
+,gene_2,419,337,756,+,-,hypothetical protein,-,-,- -
+,gene_3,1337,707,2044,+,YP_008059213.1,putative terminase large subunit,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HGTV-1",200,PF03237.10 Terminase_6
+,gene_4,215,1971,2186,+,-,hypothetical protein,-,-,- -
+,gene_5-partial,459,2306,2765,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6815061_1__length=287,,,,,,,,,,
+,gene_1-partial,398,1,399,+,-,hypothetical protein,-,-,- -
+,gene_2,731,396,1127,-,YP_007006110.1,putative phosphate starvation-inducible protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Cyanophage S-TIM5",109,PF02562.11 PhoH
+,gene_3,755,1178,1933,+,YP_007378978.1,putative radical SAM family-like protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HVTV-1",132,PF13394.1 Fer4_14
+,gene_4,758,1949,2707,+,-,hypothetical protein,-,-,PF13521.1 AAA_28
+,gene_5-partial,172,2704,2876,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6815809_1__length=292,,,,,,,,,,
+,gene_1-partial,74,1,75,+,-,hypothetical protein,-,-,- -
+,gene_2,617,72,689,+,YP_007673452.1,putative 6-pyruvoyl tetrahydrobiopterin synthase,"Viruses dsDNA viruses, no RNA stage Caudovirales Siphoviridae unclassified Siphoviridae Cellulophaga phage phiST",118,PF01242.14 PTPS
+,gene_3,722,690,1412,-,YP_007006110.1,putative phosphate starvation-inducible protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Cyanophage S-TIM5",107,PF02562.11 PhoH
+,gene_4,755,1464,2219,+,YP_007378978.1,putative radical SAM family-like protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HVTV-1",137,PF13394.1 Fer4_14
+,gene_5-partial,691,2235,2926,+,-,hypothetical protein,-,-,PF13521.1 AAA_28
+4740_ETNP_6_85_revised_C6815889_1__length=293,,,,,,,,,,
+,gene_1,158,2,160,+,-,hypothetical protein,-,-,- -
+,gene_2,1298,179,1477,+,-,hypothetical protein,-,-,- -
+,gene_3-partial,1454,1477,2931,+,YP_008059148.1,putative portal protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-5",219,PF04860.7 Phage_portal
+4740_ETNP_6_85_revised_C6816417_1__length=296,,,,,,,,,,
+,gene_1-partial,578,1,579,+,YP_008059678.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-1",56.6,- -
+,gene_2,440,579,1019,+,-,hypothetical protein,-,-,- -
+,gene_3,1850,1065,2915,+,YP_008060355.1,putative tail tube,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HHTV-2",62.4,- -
+4740_ETNP_6_85_revised_C6816517_1__length=297,,,,,,,,,,
+,gene_1-partial,392,1,393,+,-,hypothetical protein,-,-,- -
+,gene_2,1949,418,2367,+,YP_008059067.1,putative ribonucleotide reductase,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-5",363,PF02867.10 Ribonuc_red_lgC
+,gene_3,221,2377,2598,+,-,hypothetical protein,-,-,- -
+,gene_4-partial,322,2650,2972,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6816547_1__length=297,,,,,,,,,,
+,gene_1-partial,1183,1,1184,-,-,hypothetical protein,-,-,- -
+,gene_2,440,1228,1668,-,-,hypothetical protein,-,-,- -
+,gene_3,1121,1668,2789,-,YP_008059165.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-5",64.7,- -
+,gene_4-partial,176,2799,2975,-,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6817127_1__length=301,,,,,,,,,,
+,gene_1-partial,314,1,315,+,-,hypothetical protein,-,-,- -
+,gene_2,1370,347,1717,+,YP_007379024.1,putative prohead protease,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HVTV-1",79,PF04586.12 Peptidase_U35
+,gene_3,1178,1734,2912,+,YP_008059673.1,putative major capsid protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-1",162,PF05065.8 Phage_capsid
+,gene_4-partial,65,2951,3016,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6817271_1__length=302,,,,,,,,,,
+,gene_1-partial,1055,1,1056,+,YP_008059673.1,putative major capsid protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-1",76.6,- -
+,gene_2,323,1139,1462,+,-,hypothetical protein,-,-,- -
+,gene_3,272,1517,1789,+,-,hypothetical protein,-,-,- -
+,gene_4,926,1793,2719,+,-,hypothetical protein,-,-,- -
+,gene_5-partial,292,2735,3027,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6817315_1__length=303,,,,,,,,,,
+,gene_1-partial,176,3,179,+,-,hypothetical protein,-,-,- -
+,gene_2,794,167,961,+,YP_008058483.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HRTV-5",75.9,- -
+,gene_3,734,942,1676,+,YP_214401.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae Tevenvirinae T4likevirus unclassified T4-like viruses Prochlorococcus phage P-SSM2",80.9,PF13640.1 2OG-FeII_Oxy_3
+,gene_4,224,1686,1910,+,-,hypothetical protein,-,-,- -
+,gene_5,188,1852,2040,+,-,hypothetical protein,-,-,- -
+,gene_6,215,2196,2411,+,-,hypothetical protein,-,-,- -
+,gene_7,347,2408,2755,+,-,hypothetical protein,-,-,- -
+,gene_8,194,2788,2982,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6817739_1__length=306,,,,,,,,,,
+,gene_1-partial,538,1,539,-,-,hypothetical protein,-,-,- -
+,gene_2,209,550,759,-,-,hypothetical protein,-,-,- -
+,gene_3,395,764,1159,-,-,hypothetical protein,-,-,- -
+,gene_4,299,1168,1467,-,-,hypothetical protein,-,-,- -
+,gene_5,344,1518,1862,-,-,hypothetical protein,-,-,- -
+,gene_6,356,1872,2228,-,-,hypothetical protein,-,-,- -
+,gene_7-partial,818,2240,3058,-,YP_008059673.1,putative major capsid protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-1",58.9,- -
+4740_ETNP_6_85_revised_C6817759_1__length=306,,,,,,,,,,
+,gene_1-partial,324,1,325,-,YP_007003638.1,putative bacteriophage lambda NinG protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Siphoviridae unclassified Siphoviridae Riemerella phage RAP44",52.4,PF05766.7 NinG
+,gene_2,260,434,694,-,-,hypothetical protein,-,-,- -
+,gene_3,665,710,1375,-,YP_008083102.1,putative adenine methyltransferase,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HSTV-1",92.8,PF01555.13 N6_N4_Mtase
+,gene_4,392,1372,1764,-,-,hypothetical protein,-,-,- -
+,gene_5,122,1757,1879,-,-,hypothetical protein,-,-,- -
+,gene_6,590,1872,2462,-,YP_006382298.1,putative phage regulatory protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Siphoviridae unclassified Siphoviridae Staphylococcus phage TEM123",85.1,- -
+,gene_7,368,2455,2823,-,-,hypothetical protein,-,-,- -
+,gene_8-partial,236,2826,3062,-,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6817923_1__length=307,,,,,,,,,,
+,gene_1,464,50,514,+,-,hypothetical protein,-,-,- -
+,gene_2,743,531,1274,+,NP_861657.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HF1",100,- -
+,gene_3,575,1265,1840,+,YP_009008176.1,putative 2OG-Fe(II) oxygenase,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae Tevenvirinae T4likevirus unclassified T4-like viruses Synechococcus phage S-MbCM7",93.2,PF13640.1 2OG-FeII_Oxy_3
+,gene_4,584,1825,2409,+,YP_007517934.1,putative ferrochelatase,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Pelagibacter phage HTVC008M",107,PB016838 Pfam-B_16838
+,gene_5,650,2384,3034,+,YP_009008176.1,putative 2OG-Fe(II) oxygenase,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae Tevenvirinae T4likevirus unclassified T4-like viruses Synechococcus phage S-MbCM7",58.2,- -
+4740_ETNP_6_85_revised_C6818389_1__length=311,,,,,,,,,,
+,gene_1-partial,194,1,195,+,-,hypothetical protein,-,-,- -
+,gene_2,350,192,542,+,-,hypothetical protein,-,-,- -
+,gene_3,1640,529,2169,+,YP_008059213.1,putative terminase large subunit,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HGTV-1",79.3,PF03237.10 Terminase_6
+,gene_4-partial,897,2214,3111,+,-,hypothetical protein,-,-,PF04860.7 Phage_portal
+4740_ETNP_6_85_revised_C6818781_1__length=314,,,,,,,,,,
+,gene_1-partial,555,1,556,-,-,hypothetical protein,-,-,- -
+,gene_2,503,633,1136,-,NP_818435.1,putative polynucleotide kinase,"Viruses dsDNA viruses, no RNA stage Caudovirales Siphoviridae unclassified Siphoviridae Mycobacterium phage Omega",79,- -
+,gene_3,242,1355,1597,-,-,hypothetical protein,-,-,- -
+,gene_4,347,1594,1941,-,-,hypothetical protein,-,-,- -
+,gene_5,245,1941,2186,-,YP_008059349.1,putative thioredoxin,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HGTV-1",58.2,PF00085.15 Thioredoxin
+,gene_6,158,2189,2347,-,-,hypothetical protein,-,-,PF10262.4 Rdx
+,gene_7,386,2401,2787,-,YP_007877744.1,putative endonuclease,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Cyanophage P-RSM1",88.2,PF00565.12 SNase
+,gene_8,182,2870,3052,-,-,hypothetical protein,-,-,- -
+,gene_9-partial,80,3064,3144,-,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6819213_1__length=318,,,,,,,,,,
+,gene_1-partial,209,1,210,-,-,hypothetical protein,-,-,- -
+,gene_2,140,211,351,-,-,hypothetical protein,-,-,- -
+,gene_3,380,399,779,-,-,hypothetical protein,-,-,- -
+,gene_4,1781,791,2572,-,YP_008060355.1,putative tail tube,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HHTV-2",66.6,- -
+,gene_5,437,2607,3044,-,-,hypothetical protein,-,-,- -
+,gene_6-partial,140,3044,3184,-,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6820165_1__length=326,,,,,,,,,,
+,gene_1,926,50,976,+,-,hypothetical protein,-,-,- -
+,gene_2,584,986,1570,+,-,hypothetical protein,-,-,- -
+,gene_3,797,1573,2370,+,-,hypothetical protein,-,-,- -
+,gene_4,302,2726,3028,+,YP_008059529.1,putative HNH protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HRTV-4",50.4,- -
+,gene_5-partial,235,3034,3269,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6820919_1__length=334,,,,,,,,,,
+,gene_1-partial,81,1,82,-,-,hypothetical protein,-,-,- -
+,gene_2,206,97,303,-,-,hypothetical protein,-,-,- -
+,gene_3,152,359,511,-,-,hypothetical protein,-,-,- -
+,gene_4,398,687,1085,-,-,hypothetical protein,-,-,PF05766.7 NinG
+,gene_5,197,1072,1269,-,-,hypothetical protein,-,-,- -
+,gene_6,458,1362,1820,-,YP_006560414.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA phages Persicivirga phage P12024L",62.8,- -
+,gene_7,149,1820,1969,-,-,hypothetical protein,-,-,- -
+,gene_8,464,1966,2430,-,YP_008059219.1,putative prohead protease,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HGTV-1",97.8,- -
+,gene_9,143,2432,2575,-,-,hypothetical protein,-,-,- -
+,gene_10,467,2572,3039,-,YP_007517735.1,putative peptidase M15,"Viruses dsDNA viruses, no RNA stage Caudovirales Podoviridae unclassified Podoviridae Pelagibacter phage HTVC010P",96.7,PF08291.6 Peptidase_M15_3
+,gene_11,254,3026,3280,-,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6822015_1__length=345,,,,,,,,,,
+,gene_1,152,42,194,+,-,hypothetical protein,-,-,- -
+,gene_2,1475,181,1656,+,NP_665920.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Natrialba phage PhiCh1",117,PF03237.10 Terminase_6
+,gene_3,149,1795,1944,+,-,hypothetical protein,-,-,- -
+,gene_4,1475,1944,3419,+,YP_008059148.1,putative portal protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-5",89.4,PF04860.7 Phage_portal
+,gene_5-partial,95,3362,3457,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6822301_1__length=348,,,,,,,,,,
+,gene_1,1322,375,1697,+,YP_008059213.1,putative terminase large subunit,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HGTV-1",109,PF03237.10 Terminase_6
+,gene_2,134,1694,1828,+,-,hypothetical protein,-,-,- -
+,gene_3,371,1818,2189,+,-,hypothetical protein,-,-,- -
+,gene_4,566,2189,2755,+,-,hypothetical protein,-,-,- -
+,gene_5-partial,733,2755,3488,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6822547_1__length=351,,,,,,,,,,
+,gene_1-partial,802,1,803,-,-,hypothetical protein,-,-,- -
+,gene_2,545,876,1421,-,YP_007517934.1,putative ferrochelatase,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Pelagibacter phage HTVC008M",99.4,PB016838 Pfam-B_16838
+,gene_3,569,1421,1990,-,YP_009008176.1,putative 2OG-Fe(II) oxygenase,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae Tevenvirinae T4likevirus unclassified T4-like viruses Synechococcus phage S-MbCM7",107,PF13640.1 2OG-FeII_Oxy_3
+,gene_4,764,1981,2745,-,YP_007379119.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HSTV-2",96.3,- -
+,gene_5,419,2785,3204,-,-,hypothetical protein,-,-,- -
+,gene_6-partial,302,3209,3511,-,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6824779_1__length=379,,,,,,,,,,
+,gene_1-partial,99,1,100,-,-,hypothetical protein,-,-,- -
+,gene_2,1442,90,1532,-,YP_008058518.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HRTV-5",83.2,- -
+,gene_3,623,1529,2152,-,-,hypothetical protein,-,-,- -
+,gene_4,200,2217,2417,-,-,hypothetical protein,-,-,- -
+,gene_5,263,2460,2723,-,-,hypothetical protein,-,-,- -
+,gene_6,296,2720,3016,-,-,hypothetical protein,-,-,- -
+,gene_7,293,3009,3302,-,-,hypothetical protein,-,-,- -
+,gene_8-partial,290,3503,3793,-,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6825297_1__length=386,,,,,,,,,,
+,gene_1-partial,78,1,79,-,-,hypothetical protein,-,-,- -
+,gene_2,596,244,840,-,-,hypothetical protein,-,-,- -
+,gene_3,1877,849,2726,-,YP_008059666.1,putative portal protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-1",143,PF04860.7 Phage_portal
+,gene_4,443,2729,3172,-,-,hypothetical protein,-,-,- -
+,gene_5,233,3188,3421,-,YP_009015391.1,putative gp80,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unassigned Myoviridae Bacillus phage G",53.5,PF00462.19 Glutaredoxin
+,gene_6-partial,395,3466,3861,-,NP_861655.1,putative ribonucleotide reductase,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HF1",80.1,PF02867.10 Ribonuc_red_lgC
+4740_ETNP_6_85_revised_C6825947_1__length=395,,,,,,,,,,
+,gene_1-partial,172,1,173,-,-,hypothetical protein,-,-,- -
+,gene_2,227,230,457,-,-,hypothetical protein,-,-,- -
+,gene_3,521,454,975,-,YP_717721.1,putative gp54,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae Tevenvirinae T4likevirus unclassified T4-like viruses Synechococcus phage syn9",104,PB016838 Pfam-B_16838
+,gene_4,587,1000,1587,-,YP_004324849.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Prochlorococcus phage P-SSM7",71.2,- -
+,gene_5,569,1575,2144,-,YP_009008176.1,putative 2OG-Fe(II) oxygenase,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae Tevenvirinae T4likevirus unclassified T4-like viruses Synechococcus phage S-MbCM7",97.4,PF13640.1 2OG-FeII_Oxy_3
+,gene_6,773,2135,2908,-,YP_007379119.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HSTV-2",89.4,- -
+,gene_7,464,2960,3424,-,-,hypothetical protein,-,-,- -
+,gene_8-partial,530,3427,3957,-,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6826373_1__length=401,,,,,,,,,,
+,gene_1-partial,957,1,958,-,YP_008059666.1,putative portal protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-1",103,- -
+,gene_2,473,964,1437,-,-,hypothetical protein,-,-,- -
+,gene_3,1943,1505,3448,-,NP_861655.1,putative ribonucleotide reductase,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HF1",347,PF02867.10 Ribonuc_red_lgC
+,gene_4-partial,539,3480,4019,-,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6827045_1__length=414,,,,,,,,,,
+,gene_1-partial,554,1,555,-,-,hypothetical protein,-,-,- -
+,gene_2,161,568,729,-,-,hypothetical protein,-,-,- -
+,gene_3,383,792,1175,-,-,hypothetical protein,-,-,- -
+,gene_4,1772,1185,2957,-,YP_008060355.1,putative tail tube,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HHTV-2",53.9,- -
+,gene_5,434,3001,3435,-,-,hypothetical protein,-,-,- -
+,gene_6-partial,704,3435,4139,-,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6827457_1__length=420,,,,,,,,,,
+,gene_1,593,81,674,+,YP_008129955.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Prochlorococcus phage P-SSM3",125,PF13640.1 2OG-FeII_Oxy_3
+,gene_2,599,671,1270,+,YP_004322526.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Prochlorococcus phage P-HM1",53.1,PF13759.1 2OG-FeII_Oxy_5
+,gene_3,686,1260,1946,+,YP_007379119.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HSTV-2",120,- -
+,gene_4,539,1943,2482,+,YP_009008176.1,putative 2OG-Fe(II) oxygenase,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae Tevenvirinae T4likevirus unclassified T4-like viruses Synechococcus phage S-MbCM7",89.7,PF13640.1 2OG-FeII_Oxy_3
+,gene_5,575,2470,3045,+,YP_004324646.1,putative ferrochelatase,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Synechococcus phage S-SSM5",99,PB016838 Pfam-B_16838
+,gene_6,374,3036,3410,-,-,hypothetical protein,-,-,- -
+,gene_7,668,3420,4088,-,YP_007674975.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA phages Cyanophage KBS-S-2A",77.8,PF07484.7 Collar
+,gene_8-partial,119,4088,4207,-,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6827461_1__length=421,,,,,,,,,,
+,gene_1-partial,1148,1,1149,+,YP_008059148.1,putative portal protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-5",94.4,- -
+,gene_2,278,1130,1408,+,-,hypothetical protein,-,-,- -
+,gene_3,446,1398,1844,+,-,hypothetical protein,-,-,- -
+,gene_4,443,1846,2289,-,-,hypothetical protein,-,-,- -
+,gene_5,224,2337,2561,+,-,hypothetical protein,-,-,- -
+,gene_6,251,2599,2850,+,-,hypothetical protein,-,-,- -
+,gene_7,254,2883,3137,+,-,hypothetical protein,-,-,- -
+,gene_8-partial,1001,3209,4210,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6827619_1__length=423,,,,,,,,,,
+,gene_1,449,43,492,-,-,hypothetical protein,-,-,- -
+,gene_2,368,489,857,-,-,hypothetical protein,-,-,- -
+,gene_3,1655,854,2509,-,YP_008059678.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-1",59.3,- -
+,gene_4,860,2533,3393,-,-,hypothetical protein,-,-,- -
+,gene_5,299,3399,3698,-,-,hypothetical protein,-,-,- -
+,gene_6,176,3715,3891,-,-,hypothetical protein,-,-,- -
+,gene_7,281,3906,4187,-,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6827741_1__length=425,,,,,,,,,,
+,gene_1-partial,117,1,118,-,-,hypothetical protein,-,-,- -
+,gene_2,1934,166,2100,-,YP_008059588.1,putative ribonucleotide reductase,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-1",343,PF02867.10 Ribonuc_red_lgC
+,gene_3,1661,2110,3771,-,-,hypothetical protein,-,-,- -
+,gene_4-partial,488,3771,4259,-,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6828653_1__length=444,,,,,,,,,,
+,gene_1-partial,983,2,985,+,-,hypothetical protein,-,-,- -
+,gene_2,449,982,1431,+,-,hypothetical protein,-,-,- -
+,gene_3,224,1438,1662,+,-,hypothetical protein,-,-,PF01165.15 Ribosomal_S21
+,gene_4,425,1704,2129,+,-,hypothetical protein,-,-,- -
+,gene_5,1529,2276,3805,+,YP_008060371.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HHTV-2",52.8,- -
+,gene_6-partial,441,4008,4449,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6828859_1__length=449,,,,,,,,,,
+,gene_1-partial,232,1,233,-,-,hypothetical protein,-,-,- -
+,gene_2,266,249,515,-,-,hypothetical protein,-,-,- -
+,gene_3,1334,610,1944,-,YP_008059673.1,putative major capsid protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-1",79.7,- -
+,gene_4,809,1985,2794,-,-,hypothetical protein,-,-,- -
+,gene_5,218,2957,3175,-,-,hypothetical protein,-,-,- -
+,gene_6,491,3200,3691,-,-,hypothetical protein,-,-,- -
+,gene_7-partial,761,3736,4497,-,YP_004934628.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Siphoviridae unclassified Siphoviridae Synechococcus phage S-CBS1",60.8,PB001945 Pfam-B_1945
+4740_ETNP_6_85_revised_C6829189_1__length=458,,,,,,,,,,
+,gene_1-partial,239,3,242,+,-,hypothetical protein,-,-,- -
+,gene_2,554,239,793,+,YP_008059635.1,putative QueC,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-1",63.5,PF06508.8 ExsB
+,gene_3,644,790,1434,+,YP_009016184.1,putative gp03,"Viruses dsDNA viruses, no RNA stage Caudovirales Siphoviridae unclassified Siphoviridae Rhodococcus phage ReqiPine5",63.9,PB005859 Pfam-B_5859
+,gene_4,455,1435,1890,-,-,hypothetical protein,-,-,PF13384.1 HTH_23
+,gene_5,170,1887,2057,-,-,hypothetical protein,-,-,- -
+,gene_6,377,2073,2450,-,-,hypothetical protein,-,-,- -
+,gene_7,245,2429,2674,-,YP_214262.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae Tevenvirinae T4likevirus unclassified T4-like viruses Prochlorococcus phage P-SSM2",52,PB018132 Pfam-B_18132
+,gene_8,641,2684,3325,-,-,hypothetical protein,-,-,- -
+,gene_9,413,3325,3738,-,-,hypothetical protein,-,-,- -
+,gene_10-partial,842,3742,4584,-,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6829339_1__length=463,,,,,,,,,,
+,gene_1-partial,1154,1,1155,+,YP_008059213.1,putative terminase large subunit,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HGTV-1",173,PF03237.10 Terminase_6
+,gene_2,365,1165,1530,+,-,hypothetical protein,-,-,- -
+,gene_3,452,1520,1972,+,-,hypothetical protein,-,-,PF00565.12 SNase
+,gene_4,464,1969,2433,+,-,hypothetical protein,-,-,- -
+,gene_5,1097,2444,3541,+,YP_001429612.1,putative portal protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Bacillus phage 0305phi8-36",58.9,PF04860.7 Phage_portal
+,gene_6-partial,1089,3543,4632,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6829563_1__length=469,,,,,,,,,,
+,gene_1,656,58,714,+,-,hypothetical protein,-,-,- -
+,gene_2,203,716,919,+,-,hypothetical protein,-,-,- -
+,gene_3,329,951,1280,+,-,hypothetical protein,-,-,- -
+,gene_4,905,1289,2194,+,-,hypothetical protein,-,-,- -
+,gene_5,326,2194,2520,+,-,hypothetical protein,-,-,- -
+,gene_6,695,2543,3238,+,YP_717710.1,putative gp43,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae Tevenvirinae T4likevirus unclassified T4-like viruses Synechococcus phage syn9",63.9,- -
+,gene_7,704,3270,3974,+,NP_542571.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halorubrum phage HF2",65.5,- -
+,gene_8,512,3964,4476,+,YP_004325015.1,putative DNA endonuclease V,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Prochlorococcus phage P-SSM7",78.2,- -
+,gene_9,131,4491,4622,+,-,hypothetical protein,-,-,- -
+,gene_10-partial,81,4609,4690,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6829909_1__length=476,,,,,,,,,,
+,gene_1-partial,730,1,731,-,-,hypothetical protein,-,-,- -
+,gene_2,410,746,1156,-,-,hypothetical protein,-,-,- -
+,gene_3,383,1153,1536,-,-,hypothetical protein,-,-,- -
+,gene_4,362,1546,1908,-,-,hypothetical protein,-,-,- -
+,gene_5,1922,1941,3863,-,YP_008059148.1,putative portal protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-5",202,PF04860.7 Phage_portal
+,gene_6,395,3856,4251,-,-,hypothetical protein,-,-,- -
+,gene_7,515,4248,4763,-,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6830803_1__length=502,,,,,,,,,,
+,gene_1-partial,149,1,150,+,-,hypothetical protein,-,-,- -
+,gene_2,764,183,947,+,-,hypothetical protein,-,-,- -
+,gene_3,524,986,1510,+,-,hypothetical protein,-,-,- -
+,gene_4,1382,1510,2892,+,YP_008059213.1,putative terminase large subunit,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HGTV-1",162,PF03237.10 Terminase_6
+,gene_5,1610,2923,4533,+,-,hypothetical protein,-,-,- -
+,gene_6-partial,502,4523,5025,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6831347_1__length=518,,,,,,,,,,
+,gene_1-partial,1572,1,1573,-,YP_008059666.1,putative portal protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-1",128,PF04860.7 Phage_portal
+,gene_2,443,1577,2020,-,-,hypothetical protein,-,-,- -
+,gene_3,1895,2053,3948,-,YP_007378927.1,putative ribonucleotide reductase alpha subunit,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HVTV-1",359,PF02867.10 Ribonuc_red_lgC
+,gene_4-partial,1223,3961,5184,-,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6831485_1__length=523,,,,,,,,,,
+,gene_1-partial,722,2,724,+,-,hypothetical protein,-,-,- -
+,gene_2,449,721,1170,+,-,hypothetical protein,-,-,- -
+,gene_3,221,1175,1396,+,-,hypothetical protein,-,-,PF01165.15 Ribosomal_S21
+,gene_4,401,1439,1840,+,-,hypothetical protein,-,-,- -
+,gene_5,1310,1947,3257,+,YP_008060371.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HHTV-2",54.3,- -
+,gene_6,1598,3442,5040,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6831879_1__length=535,,,,,,,,,,
+,gene_1-partial,947,1,948,-,YP_006546302.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Siphoviridae unclassified Siphoviridae Thermoanaerobacterium phage THSA-485A",50.1,PF04860.7 Phage_portal
+,gene_2,413,993,1406,-,-,hypothetical protein,-,-,- -
+,gene_3,212,1403,1615,-,-,hypothetical protein,-,-,- -
+,gene_4,1280,1617,2897,-,YP_001467938.1,putative terminase large subunit,"Viruses dsDNA viruses, no RNA stage Caudovirales Siphoviridae unclassified Siphoviridae Thermus phage P23-45",211,PF03237.10 Terminase_6
+,gene_5,515,2843,3358,-,-,hypothetical protein,-,-,- -
+,gene_6,911,3342,4253,-,YP_003969507.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae Tevenvirinae T4likevirus unclassified T4-like viruses Aeromonas phage phiAS5",298,- -
+,gene_7,614,4256,4870,-,YP_008083102.1,putative adenine methyltransferase,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HSTV-1",93.2,PF02195.13 ParBc
+,gene_8,218,4852,5070,-,-,hypothetical protein,-,-,- -
+,gene_9-partial,251,5102,5353,-,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6831993_1__length=540,,,,,,,,,,
+,gene_1,443,173,616,+,-,hypothetical protein,-,-,- -
+,gene_2,209,979,1188,-,-,hypothetical protein,-,-,- -
+,gene_3,551,1215,1766,-,-,hypothetical protein,-,-,PF06941.7 NT5C
+,gene_4,278,1840,2118,-,-,hypothetical protein,-,-,- -
+,gene_5,380,2115,2495,-,YP_008058389.1,putative SNase-like protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-2",51.2,PF00565.12 SNase
+,gene_6,380,2492,2872,-,-,hypothetical protein,-,-,PB003533 Pfam-B_3533
+,gene_7,230,3006,3236,-,-,hypothetical protein,-,-,- -
+,gene_8,242,3273,3515,-,-,hypothetical protein,-,-,- -
+,gene_9,209,3502,3711,-,-,hypothetical protein,-,-,- -
+,gene_10,287,3744,4031,-,-,hypothetical protein,-,-,- -
+,gene_11,374,4101,4475,-,-,hypothetical protein,-,-,- -
+,gene_12,257,4472,4729,-,-,hypothetical protein,-,-,- -
+,gene_13,470,4787,5257,-,YP_008125496.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae Tevenvirinae Schizot4likevirus Vibrio phage nt-1",54.7,PF04308.7 DUF458
+4740_ETNP_6_85_revised_C6832109_1__length=544,,,,,,,,,,
+,gene_1-partial,806,1,807,+,YP_007674474.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Siphoviridae unclassified Siphoviridae Synechococcus phage S-SKS1",103,PF02086.10 MethyltransfD12
+,gene_2,908,821,1729,+,YP_009015537.1,putative gp234,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unassigned Myoviridae Bacillus phage G",142,PF03747.9 ADP_ribosyl_GH
+,gene_3,620,1732,2352,+,-,hypothetical protein,-,-,- -
+,gene_4,1007,2349,3356,+,YP_009015423.1,putative gp120,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unassigned Myoviridae Bacillus phage G",310,PF00478.20 IMPDH
+,gene_5,704,3422,4126,+,YP_009008745.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Podoviridae unclassified Podoviridae Escherichia phage KBNP1711",69.3,- -
+,gene_6,539,4148,4687,+,YP_008059283.1,putative trimeric dUTPase,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HGTV-1",69.7,- -
+,gene_7-partial,745,4697,5442,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6832445_1__length=559,,,,,,,,,,
+,gene_1-partial,572,2,574,+,-,hypothetical protein,-,-,PF07484.7 Collar
+,gene_2,446,574,1020,+,-,hypothetical protein,-,-,- -
+,gene_3,485,1011,1496,-,-,hypothetical protein,-,-,PB010827 Pfam-B_10827
+,gene_4,542,1506,2048,-,YP_008125571.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Synechococcus phage S-CAM8",99.4,PB016838 Pfam-B_16838
+,gene_5,539,2048,2587,-,YP_009008176.1,putative 2OG-Fe(II) oxygenase,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae Tevenvirinae T4likevirus unclassified T4-like viruses Synechococcus phage S-MbCM7",85.5,PF13640.1 2OG-FeII_Oxy_3
+,gene_6,683,2584,3267,-,NP_542571.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halorubrum phage HF2",105,- -
+,gene_7,527,3260,3787,-,YP_004324174.1,putative carbamoyltransferase,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Synechococcus phage S-SSM7",199,PF02543.10 CmcH_NodU
+,gene_8,632,3780,4412,-,-,hypothetical protein,-,-,PB010827 Pfam-B_10827
+,gene_9,998,4405,5403,-,YP_008125569.1,putative carbamoyltransferase,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Synechococcus phage S-CAM8",189,PF02543.10 CmcH_NodU
+,gene_10-partial,206,5384,5590,-,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6832557_1__length=564,,,,,,,,,,
+,gene_1-partial,191,1,192,-,-,hypothetical protein,-,-,- -
+,gene_2,242,198,440,-,-,hypothetical protein,-,-,- -
+,gene_3,341,437,778,-,-,hypothetical protein,-,-,- -
+,gene_4,1274,781,2055,-,-,hypothetical protein,-,-,- -
+,gene_5,221,2065,2286,-,-,hypothetical protein,-,-,- -
+,gene_6,395,2292,2687,-,-,hypothetical protein,-,-,- -
+,gene_7,431,2684,3115,-,-,hypothetical protein,-,-,- -
+,gene_8,227,3141,3368,-,-,hypothetical protein,-,-,- -
+,gene_9,1649,3368,5017,-,YP_008059148.1,putative portal protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-5",207,PF04860.7 Phage_portal
+,gene_10-partial,611,5033,5644,-,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6832591_1__length=565,,,,,,,,,,
+,gene_1-partial,1351,1,1352,-,YP_008059148.1,putative portal protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-5",206,PF04860.7 Phage_portal
+,gene_2,1295,1474,2769,-,-,hypothetical protein,-,-,- -
+,gene_3,374,2830,3204,-,-,hypothetical protein,-,-,- -
+,gene_4,1499,3215,4714,-,YP_008125994.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Podoviridae unclassified Podoviridae Alteromonas phage vB_AmaP_AD45-P Alteromonas phage vB_AmaP_AD45-P1",67.4,PF03237.10 Terminase_6
+,gene_5-partial,938,4719,5657,-,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6832665_1__length=568,,,,,,,,,,
+,gene_1,338,70,408,+,-,hypothetical protein,-,-,- -
+,gene_2,194,525,719,+,-,hypothetical protein,-,-,- -
+,gene_3,191,709,900,+,-,hypothetical protein,-,-,- -
+,gene_4,2318,940,3258,+,YP_008059347.1,putative HSP90 chaperone,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HGTV-1",56.6,- -
+,gene_5,128,3255,3383,+,-,hypothetical protein,-,-,- -
+,gene_6,188,3380,3568,+,-,hypothetical protein,-,-,- -
+,gene_7,698,3568,4266,+,-,hypothetical protein,-,-,- -
+,gene_8,122,4525,4647,+,-,hypothetical protein,-,-,- -
+,gene_9,266,4652,4918,+,-,hypothetical protein,-,-,- -
+,gene_10,206,4915,5121,+,-,hypothetical protein,-,-,- -
+,gene_11,251,5207,5458,+,-,hypothetical protein,-,-,- -
+,gene_12-partial,233,5455,5688,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6832729_1__length=571,,,,,,,,,,
+,gene_1-partial,2910,1,2911,-,-,hypothetical protein,-,-,- -
+,gene_2,1988,2892,4880,-,YP_008059666.1,putative portal protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-1",140,- -
+,gene_3,452,4885,5337,-,-,hypothetical protein,-,-,- -
+,gene_4,239,5350,5589,-,-,hypothetical protein,-,-,PF00462.19 Glutaredoxin
+4740_ETNP_6_85_revised_C6832747_1__length=571,,,,,,,,,,
+,gene_1-partial,221,1,222,-,-,hypothetical protein,-,-,- -
+,gene_2,209,230,439,-,-,hypothetical protein,-,-,- -
+,gene_3,1643,441,2084,-,YP_008059666.1,putative portal protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-1",191,PF04860.7 Phage_portal
+,gene_4,1325,2085,3410,-,-,hypothetical protein,-,-,- -
+,gene_5,1442,3422,4864,-,YP_008125994.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Podoviridae unclassified Podoviridae Alteromonas phage vB_AmaP_AD45-P Alteromonas phage vB_AmaP_AD45-P1",63.5,PF03237.10 Terminase_6
+,gene_6,857,4855,5712,-,YP_655873.1,putative gp8,"Viruses dsDNA viruses, no RNA stage Caudovirales Siphoviridae unclassified Siphoviridae Mycobacterium phage Wildcat",70.5,PF12627.2 PolyA_pol_RNAbd
+4740_ETNP_6_85_revised_C6832813_1__length=574,,,,,,,,,,
+,gene_1-partial,719,2,721,+,-,hypothetical protein,-,-,- -
+,gene_2,224,757,981,+,-,hypothetical protein,-,-,- -
+,gene_3,1022,990,2012,+,YP_002300426.1,putative gp32.85,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae Spounavirinae Spounalikevirus Bacillus phage SPO1",73.2,PF01367.15 5_3_exonuc
+,gene_4,269,2039,2308,+,-,hypothetical protein,-,-,- -
+,gene_5,140,2743,2883,+,-,hypothetical protein,-,-,- -
+,gene_6,800,2923,3723,+,YP_007378952.1,putative Hef nuclease,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HVTV-1",50.8,PB000075 Pfam-B_75
+,gene_7,533,3732,4265,+,-,hypothetical protein,-,-,- -
+,gene_8,227,4270,4497,+,-,hypothetical protein,-,-,- -
+,gene_9,533,4651,5184,+,-,hypothetical protein,-,-,- -
+,gene_10-partial,525,5215,5740,+,-,hypothetical protein,-,-,PF01555.13 N6_N4_Mtase
+4740_ETNP_6_85_revised_C6833383_1__length=599,,,,,,,,,,
+,gene_1-partial,822,1,823,-,-,hypothetical protein,-,-,- -
+,gene_2,1145,891,2036,-,YP_004324831.1,putative tryptophan halogenase,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Synechococcus phage S-SSM5",278,PF04820.9 Trp_halogenase
+,gene_3,542,2036,2578,-,YP_007672989.1,putative prolyl 4-hydroxylase,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Synechococcus phage S-CAM1",100,PF13640.1 2OG-FeII_Oxy_3
+,gene_4,743,2603,3346,-,NP_861657.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HF1",73.6,- -
+,gene_5,218,3336,3554,-,-,hypothetical protein,-,-,- -
+,gene_6,548,3554,4102,-,YP_007517934.1,putative ferrochelatase,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Pelagibacter phage HTVC008M",99.8,PB016838 Pfam-B_16838
+,gene_7,575,4090,4665,-,YP_009008176.1,putative 2OG-Fe(II) oxygenase,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae Tevenvirinae T4likevirus unclassified T4-like viruses Synechococcus phage S-MbCM7",91.7,PF13640.1 2OG-FeII_Oxy_3
+,gene_8,449,4699,5148,-,-,hypothetical protein,-,-,- -
+,gene_9,644,5158,5802,-,-,hypothetical protein,-,-,- -
+,gene_10-partial,179,5811,5990,-,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6833417_1__length=600,,,,,,,,,,
+,gene_1,1994,3,1997,+,YP_008059666.1,putative portal protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-1",140,PF04860.7 Phage_portal
+,gene_2,716,2014,2730,+,-,hypothetical protein,-,-,- -
+,gene_3,1331,2862,4193,+,YP_004934628.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Siphoviridae unclassified Siphoviridae Synechococcus phage S-CBS1",67.4,PB001945 Pfam-B_1945
+,gene_4,527,4200,4727,+,-,hypothetical protein,-,-,- -
+,gene_5,206,4739,4945,+,-,hypothetical protein,-,-,- -
+,gene_6,827,5126,5953,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6833439_1__length=602,,,,,,,,,,
+,gene_1-partial,1085,1,1086,+,NP_861655.1,putative ribonucleotide reductase,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HF1",197,PF02867.10 Ribonuc_red_lgC
+,gene_2,1337,1140,2477,+,-,hypothetical protein,-,-,- -
+,gene_3,179,2659,2838,+,-,hypothetical protein,-,-,- -
+,gene_4,428,2849,3277,+,-,hypothetical protein,-,-,- -
+,gene_5,1667,3281,4948,+,YP_008059666.1,putative portal protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-1",134,PF04860.7 Phage_portal
+,gene_6-partial,1072,4948,6020,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6833479_1__length=603,,,,,,,,,,
+,gene_1-partial,353,3,356,+,YP_007674374.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Siphoviridae unclassified Siphoviridae Synechococcus phage S-SKS1",57.8,- -
+,gene_2,659,382,1041,+,-,hypothetical protein,-,-,- -
+,gene_3,443,1041,1484,+,-,hypothetical protein,-,-,- -
+,gene_4,740,1503,2243,+,NP_861657.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HF1",93.6,- -
+,gene_5,578,2234,2812,+,YP_009008176.1,putative 2OG-Fe(II) oxygenase,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae Tevenvirinae T4likevirus unclassified T4-like viruses Synechococcus phage S-MbCM7",97.4,PF13640.1 2OG-FeII_Oxy_3
+,gene_6,557,2800,3357,+,YP_007877913.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA phages Cyanophage Syn30",104,PB016838 Pfam-B_16838
+,gene_7,257,3354,3611,+,-,hypothetical protein,-,-,- -
+,gene_8,2177,3674,5851,+,YP_007672927.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Synechococcus phage S-CAM1",50.8,PB011087 Pfam-B_11087
+,gene_9,164,5851,6015,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6833587_1__length=609,,,,,,,,,,
+,gene_1-partial,917,3,920,+,YP_007379025.1,putative major capsid protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HVTV-1",67.8,- -
+,gene_2,215,1010,1225,+,-,hypothetical protein,-,-,- -
+,gene_3,638,1225,1863,+,-,hypothetical protein,-,-,- -
+,gene_4,314,1995,2309,+,-,hypothetical protein,-,-,- -
+,gene_5,191,2309,2500,+,-,hypothetical protein,-,-,- -
+,gene_6,977,2508,3485,+,-,hypothetical protein,-,-,- -
+,gene_7,524,3638,4162,+,-,hypothetical protein,-,-,- -
+,gene_8,227,4387,4614,+,-,hypothetical protein,-,-,- -
+,gene_9,377,4731,5108,+,-,hypothetical protein,-,-,- -
+,gene_10,335,5105,5440,+,YP_009052282.1,putative protein disulfide isomerase,"Viruses dsDNA viruses, no RNA stage Phycodnaviridae unclassified Phycodnaviridae Aureococcus anophagefferens virus",57,PF00085.15 Thioredoxin
+,gene_11-partial,564,5531,6095,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6833609_1__length=610,,,,,,,,,,
+,gene_1-partial,215,3,218,+,-,hypothetical protein,-,-,- -
+,gene_2,698,223,921,+,YP_008772117.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Salmonella phage Marshall",52.4,- -
+,gene_3,182,1022,1204,+,-,hypothetical protein,-,-,- -
+,gene_4,977,1428,2405,+,YP_008059665.1,putative terminase large subunit,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-1",50.4,- -
+,gene_5,1919,2398,4317,+,-,hypothetical protein,-,-,- -
+,gene_6,248,4355,4603,+,-,hypothetical protein,-,-,- -
+,gene_7,998,4615,5613,+,-,hypothetical protein,-,-,- -
+,gene_8-partial,473,5634,6107,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6833821_1__length=621,,,,,,,,,,
+,gene_1,470,72,542,-,YP_006560381.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA phages Persicivirga phage P12024S",73.2,- -
+,gene_2,665,746,1411,-,YP_006560378.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA phages Persicivirga phage P12024S",83.2,- -
+,gene_3,230,1507,1737,-,-,hypothetical protein,-,-,- -
+,gene_4,152,1734,1886,-,-,hypothetical protein,-,-,- -
+,gene_5,158,1883,2041,-,-,hypothetical protein,-,-,- -
+,gene_6,266,2097,2363,-,-,hypothetical protein,-,-,- -
+,gene_7,911,2437,3348,-,YP_006546303.1,"putative phage terminase, large subunit, PBSX family","Viruses dsDNA viruses, no RNA stage Caudovirales Siphoviridae unclassified Siphoviridae Thermoanaerobacterium phage THSA-485A",176,PF04466.8 Terminase_3
+,gene_8,359,3575,3934,-,-,hypothetical protein,-,-,- -
+,gene_9,848,3931,4779,-,YP_008060331.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HHTV-2",220,- -
+,gene_10,731,4776,5507,-,YP_007002338.1,putative ParB nuclease,"Viruses dsDNA viruses, no RNA stage Caudovirales Siphoviridae unclassified Siphoviridae Lactobacillus phage c5",126,PF02195.13 ParBc
+,gene_11,491,5522,6013,-,-,hypothetical protein,-,-,- -
+,gene_12-partial,206,6013,6219,-,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6833871_1__length=624,,,,,,,,,,
+,gene_1-partial,2192,1,2193,+,YP_008059129.1,putative DNA polymerase elongation subunit (family B),"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-5",144,PF00136.16 DNA_pol_B
+,gene_2,182,2193,2375,+,-,hypothetical protein,-,-,- -
+,gene_3,881,2378,3259,+,-,hypothetical protein,-,-,PF12705.2 PDDEXK_1
+,gene_4,308,3252,3560,+,-,hypothetical protein,-,-,- -
+,gene_5,884,3763,4647,+,YP_007379005.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HVTV-1",50.8,- -
+,gene_6,581,4745,5326,+,-,hypothetical protein,-,-,PB000075 Pfam-B_75
+,gene_7,413,5370,5783,+,-,hypothetical protein,-,-,- -
+,gene_8-partial,457,5788,6245,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6834083_1__length=637,,,,,,,,,,
+,gene_1-partial,1646,2,1648,+,-,hypothetical protein,-,-,- -
+,gene_2,194,1648,1842,+,-,hypothetical protein,-,-,- -
+,gene_3,758,1845,2603,+,-,hypothetical protein,-,-,- -
+,gene_4,251,2600,2851,+,-,hypothetical protein,-,-,- -
+,gene_5,1415,2851,4266,+,YP_008125994.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Podoviridae unclassified Podoviridae Alteromonas phage vB_AmaP_AD45-P Alteromonas phage vB_AmaP_AD45-P1",77,PF03237.10 Terminase_6
+,gene_6,1436,4263,5699,+,-,hypothetical protein,-,-,- -
+,gene_7-partial,680,5692,6372,+,YP_008059148.1,putative portal protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-5",59.7,- -
+4740_ETNP_6_85_revised_C6834167_1__length=641,,,,,,,,,,
+,gene_1-partial,283,1,284,-,-,hypothetical protein,-,-,- -
+,gene_2,2036,284,2320,-,YP_008059148.1,putative portal protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-5",124,PF04860.7 Phage_portal
+,gene_3,452,2324,2776,-,-,hypothetical protein,-,-,- -
+,gene_4,1919,2817,4736,-,YP_008059588.1,putative ribonucleotide reductase,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-1",349,PF02867.10 Ribonuc_red_lgC
+,gene_5-partial,1664,4749,6413,-,YP_164067.1,putative large terminase subunit,"Viruses dsDNA viruses, no RNA stage Caudovirales Siphoviridae unclassified Siphoviridae Pseudomonas phage B3",50.4,- -
+4740_ETNP_6_85_revised_C6834341_1__length=650,,,,,,,,,,
+,gene_1-partial,215,2,217,+,-,hypothetical protein,-,-,- -
+,gene_2,1430,220,1650,+,-,hypothetical protein,-,-,- -
+,gene_3,416,1689,2105,+,-,hypothetical protein,-,-,- -
+,gene_4,965,2141,3106,+,YP_008059682.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-1",94,PB001711 Pfam-B_1711
+,gene_5,410,3145,3555,+,-,hypothetical protein,-,-,- -
+,gene_6,1739,3653,5392,+,-,hypothetical protein,-,-,- -
+,gene_7,929,5389,6318,+,-,hypothetical protein,-,-,- -
+,gene_8-partial,188,6315,6503,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6834433_1__length=654,,,,,,,,,,
+,gene_1-partial,242,1,243,-,-,hypothetical protein,-,-,- -
+,gene_2,269,600,869,-,-,hypothetical protein,-,-,- -
+,gene_3,761,927,1688,-,YP_008430840.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Siphoviridae unclassified Siphoviridae Mycobacterium phage AnnaL29",50.8,- -
+,gene_4,230,1761,1991,-,-,hypothetical protein,-,-,- -
+,gene_5,467,1988,2455,-,-,hypothetical protein,-,-,- -
+,gene_6,662,2760,3422,-,-,hypothetical protein,-,-,PF06067.6 DUF932
+,gene_7,467,3759,4226,+,-,hypothetical protein,-,-,- -
+,gene_8,218,4414,4632,-,-,hypothetical protein,-,-,- -
+,gene_9,209,4828,5037,-,-,hypothetical protein,-,-,- -
+,gene_10,959,5027,5986,-,YP_008059651.1,putative replication factor C small subunit,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-1",55.5,PF05496.7 RuvB_N
+,gene_11,251,5999,6250,-,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6834449_1__length=655,,,,,,,,,,
+,gene_1-partial,685,1,686,-,YP_008241527.1,putative tRNA nucleotidyltransferase/poly(A) polymerase,"Viruses dsDNA viruses, no RNA stage Caudovirales Podoviridae unassigned Podoviridae Cellulophaga phage phi17:2",143,PF01743.15 PolyA_pol
+,gene_2,272,688,960,-,-,hypothetical protein,-,-,- -
+,gene_3,347,1285,1632,-,-,hypothetical protein,-,-,- -
+,gene_4,425,1634,2059,-,-,hypothetical protein,-,-,- -
+,gene_5,611,2393,3004,-,-,hypothetical protein,-,-,- -
+,gene_6,257,3041,3298,-,-,hypothetical protein,-,-,- -
+,gene_7,695,3462,4157,-,-,hypothetical protein,-,-,PB000211 Pfam-B_211
+,gene_8,446,4242,4688,-,-,hypothetical protein,-,-,- -
+,gene_9,254,4685,4939,-,-,hypothetical protein,-,-,- -
+,gene_10,401,5336,5737,-,YP_008059280.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HGTV-1",66.2,- -
+,gene_11-partial,260,6297,6557,-,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6834557_1__length=662,,,,,,,,,,
+,gene_1-partial,770,1,771,-,-,hypothetical protein,-,-,- -
+,gene_2,263,761,1024,-,-,hypothetical protein,-,-,- -
+,gene_3,1115,1024,2139,-,YP_008059678.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-1",60.8,- -
+,gene_4,227,2151,2378,-,-,hypothetical protein,-,-,- -
+,gene_5,362,2482,2844,-,YP_004323655.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales unclassified Caudovirales Prochlorococcus phage Syn33",62.8,- -
+,gene_6,590,2882,3472,-,YP_007517728.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Podoviridae unclassified Podoviridae Pelagibacter phage HTVC010P",82.4,- -
+,gene_7,602,3473,4075,-,YP_007517728.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Podoviridae unclassified Podoviridae Pelagibacter phage HTVC010P",125,- -
+,gene_8,620,4075,4695,-,YP_007517854.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Podoviridae unclassified Podoviridae Pelagibacter phage HTVC019P",131,- -
+,gene_9,611,4695,5306,-,YP_007517853.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Podoviridae unclassified Podoviridae Pelagibacter phage HTVC019P",105,- -
+,gene_10,674,5306,5980,-,-,hypothetical protein,-,-,- -
+,gene_11,284,5977,6261,-,-,hypothetical protein,-,-,- -
+,gene_12-partial,365,6264,6629,-,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6834601_1__length=667,,,,,,,,,,
+,gene_1-partial,1325,2,1327,+,-,hypothetical protein,-,-,- -
+,gene_2,1436,1337,2773,+,NP_665920.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Natrialba phage PhiCh1",84.7,PF03237.10 Terminase_6
+,gene_3,1241,2766,4007,+,-,hypothetical protein,-,-,- -
+,gene_4,1802,4000,5802,+,YP_008059148.1,putative portal protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-5",188,PF04860.7 Phage_portal
+,gene_5,338,5833,6171,+,-,hypothetical protein,-,-,- -
+,gene_6,440,6175,6615,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6834905_1__length=688,,,,,,,,,,
+,gene_1,362,70,432,-,-,hypothetical protein,-,-,- -
+,gene_2,482,432,914,-,-,hypothetical protein,-,-,- -
+,gene_3,125,911,1036,-,-,hypothetical protein,-,-,- -
+,gene_4,203,1095,1298,-,-,hypothetical protein,-,-,- -
+,gene_5,287,1295,1582,-,-,hypothetical protein,-,-,- -
+,gene_6,446,1554,2000,-,-,hypothetical protein,-,-,- -
+,gene_7,518,2193,2711,-,-,hypothetical protein,-,-,- -
+,gene_8,191,3199,3390,-,-,hypothetical protein,-,-,- -
+,gene_9,269,3566,3835,-,-,hypothetical protein,-,-,- -
+,gene_10,1541,3846,5387,-,YP_007379024.1,putative prohead protease,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HVTV-1",75.5,PF04586.12 Peptidase_U35
+,gene_11,1052,5403,6455,-,-,hypothetical protein,-,-,- -
+,gene_12,263,6468,6731,-,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6834933_1__length=689,,,,,,,,,,
+,gene_1-partial,491,1,492,+,-,hypothetical protein,-,-,- -
+,gene_2,446,483,929,+,YP_006987292.1,putative nudix hydrolase,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Cronobacter phage vB_CsaM_GAP32",50.4,PF00293.23 NUDIX
+,gene_3,608,922,1530,+,-,hypothetical protein,-,-,PB005704 Pfam-B_5704
+,gene_4,515,1532,2047,+,-,hypothetical protein,-,-,- -
+,gene_5,419,2050,2469,+,-,hypothetical protein,-,-,- -
+,gene_6,257,2502,2759,+,-,hypothetical protein,-,-,- -
+,gene_7,362,2783,3145,+,-,hypothetical protein,-,-,- -
+,gene_8,743,3072,3815,+,-,hypothetical protein,-,-,- -
+,gene_9,350,3901,4251,+,-,hypothetical protein,-,-,- -
+,gene_10,380,4663,5043,+,-,hypothetical protein,-,-,- -
+,gene_11,980,5046,6026,+,YP_009052171.1,putative cytosine deaminase,"Viruses dsDNA viruses, no RNA stage Phycodnaviridae unclassified Phycodnaviridae Aureococcus anophagefferens virus",125,- -
+,gene_12-partial,746,6148,6894,+,YP_008059390.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HGTV-1",187,PB001248 Pfam-B_1248
+4740_ETNP_6_85_revised_C6834937_1__length=689,,,,,,,,,,
+,gene_1,584,129,713,-,-,hypothetical protein,-,-,- -
+,gene_2,686,703,1389,-,-,hypothetical protein,-,-,- -
+,gene_3,959,1389,2348,-,-,hypothetical protein,-,-,- -
+,gene_4,674,2345,3019,-,-,hypothetical protein,-,-,- -
+,gene_5,1268,3101,4369,-,-,hypothetical protein,-,-,- -
+,gene_6,830,4372,5202,-,YP_008060319.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HHTV-2",64.3,PF07728.9 AAA_5
+,gene_7,287,5389,5676,-,-,hypothetical protein,-,-,- -
+,gene_8,401,6017,6418,-,-,hypothetical protein,-,-,- -
+,gene_9,224,6597,6821,-,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6835145_1__length=705,,,,,,,,,,
+,gene_1-partial,293,1,294,+,-,hypothetical protein,-,-,PF11284.3 DUF3085
+,gene_2,227,303,530,+,-,hypothetical protein,-,-,- -
+,gene_3,227,579,806,+,-,hypothetical protein,-,-,- -
+,gene_4,761,833,1594,+,-,hypothetical protein,-,-,- -
+,gene_5,842,1595,2437,+,-,hypothetical protein,-,-,- -
+,gene_6,197,2687,2884,+,-,hypothetical protein,-,-,- -
+,gene_7,230,2859,3089,+,-,hypothetical protein,-,-,- -
+,gene_8,317,3086,3403,+,-,hypothetical protein,-,-,- -
+,gene_9,221,3390,3611,+,-,hypothetical protein,-,-,PF14090.1 HTH_39
+,gene_10,212,3753,3965,+,-,hypothetical protein,-,-,- -
+,gene_11,272,4149,4421,+,-,hypothetical protein,-,-,- -
+,gene_12,1112,4421,5533,+,YP_008058636.1,putative DNA polymerase II small subunit,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HRTV-8",70.9,PB001945 Pfam-B_1945
+,gene_13,338,5451,5789,-,YP_003856798.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Siphoviridae unclassified Siphoviridae Clostridium phage phiCTP1",54.7,- -
+4740_ETNP_6_85_revised_C6835403_1__length=724,,,,,,,,,,
+,gene_1,257,56,313,+,-,hypothetical protein,-,-,- -
+,gene_2,134,954,1088,+,-,hypothetical protein,-,-,- -
+,gene_3,494,1088,1582,+,-,hypothetical protein,-,-,- -
+,gene_4,215,1579,1794,-,-,hypothetical protein,-,-,- -
+,gene_5,530,1901,2431,+,-,hypothetical protein,-,-,PF13759.1 2OG-FeII_Oxy_5
+,gene_6,872,2428,3300,+,YP_004324294.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Synechococcus phage S-SSM7",57.4,PF13640.1 2OG-FeII_Oxy_3
+,gene_7,626,3297,3923,+,YP_008052334.1,putative FkbM family methyltransferase,"Viruses dsDNA viruses, no RNA stage Phycodnaviridae Prymnesiovirus unclassified Prymnesiovirus Phaeocystis globosa virus",74.3,PF05050.7 Methyltransf_21
+,gene_8,596,3920,4516,+,-,hypothetical protein,-,-,PF13759.1 2OG-FeII_Oxy_5
+,gene_9,557,4506,5063,+,-,hypothetical protein,-,-,- -
+,gene_10,686,5067,5753,+,NP_542571.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halorubrum phage HF2",116,- -
+,gene_11,575,5754,6329,+,-,hypothetical protein,-,-,PF13640.1 2OG-FeII_Oxy_3
+,gene_12,443,6320,6763,-,-,hypothetical protein,-,-,- -
+,gene_13-partial,473,6772,7245,-,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6835539_1__length=736,,,,,,,,,,
+,gene_1-partial,365,3,368,+,-,hypothetical protein,-,-,- -
+,gene_2,557,457,1014,-,-,hypothetical protein,-,-,- -
+,gene_3,662,1023,1685,-,YP_007673450.1,putative GTP cyclohydrolase,"Viruses dsDNA viruses, no RNA stage Caudovirales Siphoviridae unclassified Siphoviridae Cellulophaga phage phiST",226,PF01227.17 GTP_cyclohydroI
+,gene_4,605,1737,2342,+,YP_001950111.1,putative sulfotransferase-like protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Ralstonia phage RSL1",52.4,PF03567.9 Sulfotransfer_2
+,gene_5,1079,2345,3424,+,-,hypothetical protein,-,-,- -
+,gene_6,440,3437,3877,+,-,hypothetical protein,-,-,- -
+,gene_7,686,3867,4553,+,-,hypothetical protein,-,-,- -
+,gene_8,824,4592,5416,+,YP_007673452.1,putative 6-pyruvoyl tetrahydrobiopterin synthase,"Viruses dsDNA viruses, no RNA stage Caudovirales Siphoviridae unclassified Siphoviridae Cellulophaga phage phiST",117,PF01242.14 PTPS
+,gene_9,191,5417,5608,+,-,hypothetical protein,-,-,- -
+,gene_10,737,5587,6324,-,YP_009006252.1,putative PhoH-like protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae Tevenvirinae Schizot4likevirus unclassified Schizot4likevirus Vibrio phage VH7D",119,PF02562.11 PhoH
+,gene_11,743,6376,7119,+,YP_007378978.1,putative radical SAM family-like protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HVTV-1",154,PF13394.1 Fer4_14
+,gene_12-partial,250,7116,7366,+,YP_004322350.1,putative nucleotidyltransferase,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Synechococcus phage S-SM2",83.2,PF01467.21 CTP_transf_2
+4740_ETNP_6_85_revised_C6835605_1__length=740,,,,,,,,,,
+,gene_1,155,36,191,+,-,hypothetical protein,-,-,- -
+,gene_2,518,178,696,+,-,hypothetical protein,-,-,PF03838.9 RecU
+,gene_3,341,689,1030,+,-,hypothetical protein,-,-,- -
+,gene_4,278,1011,1289,+,-,hypothetical protein,-,-,- -
+,gene_5,287,1228,1515,+,-,hypothetical protein,-,-,- -
+,gene_6,275,1493,1768,+,-,hypothetical protein,-,-,- -
+,gene_7,290,1768,2058,+,-,hypothetical protein,-,-,- -
+,gene_8,206,2116,2322,+,-,hypothetical protein,-,-,- -
+,gene_9,623,2387,3010,+,-,hypothetical protein,-,-,- -
+,gene_10,1433,3007,4440,+,NP_861624.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HF1",88.6,PB003050 Pfam-B_3050
+,gene_11,299,4418,4717,+,-,hypothetical protein,-,-,PF01176.14 eIF-1a
+,gene_12,260,4714,4974,+,-,hypothetical protein,-,-,- -
+,gene_13,2189,5019,7208,+,YP_009000951.1,putative DNA polymerase delta catalytic subunit,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses Pithovirus sibericum",72.8,PF03104.14 DNA_pol_B_exo1
+,gene_14,149,7205,7354,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6835937_1__length=772,,,,,,,,,,
+,gene_1-partial,312,1,313,-,-,hypothetical protein,-,-,- -
+,gene_2,1412,567,1979,-,YP_008059213.1,putative terminase large subunit,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HGTV-1",94,PF03237.10 Terminase_6
+,gene_3,1238,1979,3217,-,YP_007237926.1,putative glycosyl transferase,"Viruses dsDNA viruses, no RNA stage Caudovirales unclassified Caudovirales Tetrasphaera phage TJE1",94.4,PF00534.15 Glycos_transf_1
+,gene_4,1985,3214,5199,-,YP_001469336.1,putative gp103,"Viruses dsDNA viruses, no RNA stage Caudovirales Siphoviridae unclassified Siphoviridae Mycobacterium phage Tweety",76.6,PF00534.15 Glycos_transf_1
+,gene_5,1328,5196,6524,-,-,hypothetical protein,-,-,PF00118.19 Cpn60_TCP1
+,gene_6,152,6617,6769,-,-,hypothetical protein,-,-,- -
+,gene_7,458,6876,7334,-,-,hypothetical protein,-,-,- -
+,gene_8,182,7337,7519,-,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6835945_1__length=772,,,,,,,,,,
+,gene_1,392,33,425,+,-,hypothetical protein,-,-,- -
+,gene_2,281,484,765,+,-,hypothetical protein,-,-,- -
+,gene_3,641,799,1440,+,YP_008059678.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-1",110,- -
+,gene_4,740,1465,2205,+,-,hypothetical protein,-,-,- -
+,gene_5,416,2202,2618,+,-,hypothetical protein,-,-,- -
+,gene_6,1007,2653,3660,+,-,hypothetical protein,-,-,- -
+,gene_7,413,3692,4105,+,-,hypothetical protein,-,-,- -
+,gene_8,221,3991,4212,+,-,hypothetical protein,-,-,- -
+,gene_9,2519,4234,6753,+,-,hypothetical protein,-,-,- -
+,gene_10,551,6755,7306,+,-,hypothetical protein,-,-,- -
+,gene_11-partial,420,7309,7729,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6836125_1__length=789,,,,,,,,,,
+,gene_1-partial,1544,1,1545,-,YP_008059148.1,putative portal protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-5",134,PF04860.7 Phage_portal
+,gene_2,452,1551,2003,-,-,hypothetical protein,-,-,- -
+,gene_3,1877,2046,3923,-,YP_007378927.1,putative ribonucleotide reductase alpha subunit,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HVTV-1",365,PF02867.10 Ribonuc_red_lgC
+,gene_4,1658,3937,5595,-,-,hypothetical protein,-,-,- -
+,gene_5,503,5582,6085,-,-,hypothetical protein,-,-,- -
+,gene_6,512,6085,6597,-,-,hypothetical protein,-,-,- -
+,gene_7,467,6581,7048,-,-,hypothetical protein,-,-,PF02075.12 RuvC
+,gene_8,497,7045,7542,-,-,hypothetical protein,-,-,- -
+,gene_9-partial,356,7542,7898,-,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6836167_1__length=795,,,,,,,,,,
+,gene_1-partial,230,1,231,-,-,hypothetical protein,-,-,- -
+,gene_2,623,244,867,-,YP_007007644.1,putative ATP-dependent Clp protease proteolyticsubunit,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Enterobacteria phage vB_KleM-RaK2",79,PF00574.18 CLP_protease
+,gene_3,239,881,1120,-,-,hypothetical protein,-,-,- -
+,gene_4,590,1120,1710,-,-,hypothetical protein,-,-,- -
+,gene_5,1103,1747,2850,-,YP_007674986.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA phages Cyanophage KBS-S-2A",81.6,PB001945 Pfam-B_1945
+,gene_6,122,3015,3137,-,-,hypothetical protein,-,-,- -
+,gene_7,2648,3149,5797,-,YP_008052401.1,putative phosphoesterase PA-phosphatase related protein,"Viruses dsDNA viruses, no RNA stage Phycodnaviridae Prymnesiovirus unclassified Prymnesiovirus Phaeocystis globosa virus",55.5,PF00293.23 NUDIX
+,gene_8,2006,5787,7793,-,YP_008059666.1,putative portal protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-1",157,PF04860.7 Phage_portal
+,gene_9-partial,182,7771,7953,-,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6836421_1__length=827,,,,,,,,,,
+,gene_1,2066,56,2122,+,YP_008059148.1,putative portal protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-5",112,PF04860.7 Phage_portal
+,gene_2,740,2175,2915,+,-,hypothetical protein,-,-,- -
+,gene_3,905,2945,3850,+,-,hypothetical protein,-,-,- -
+,gene_4,185,3875,4060,+,-,hypothetical protein,-,-,- -
+,gene_5,221,4053,4274,+,-,hypothetical protein,-,-,- -
+,gene_6,383,4331,4714,+,-,hypothetical protein,-,-,- -
+,gene_7,416,4715,5131,-,-,hypothetical protein,-,-,- -
+,gene_8,194,5206,5400,+,-,hypothetical protein,-,-,- -
+,gene_9,308,5425,5733,+,-,hypothetical protein,-,-,- -
+,gene_10,194,5767,5961,+,-,hypothetical protein,-,-,- -
+,gene_11-partial,2178,6095,8273,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6836513_1__length=838,,,,,,,,,,
+,gene_1,1847,82,1929,+,YP_008059168.1,putative tail tube,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-5",62.4,- -
+,gene_2,383,1954,2337,+,-,hypothetical protein,-,-,- -
+,gene_3,1223,2587,3810,+,-,hypothetical protein,-,-,- -
+,gene_4,620,3826,4446,+,-,hypothetical protein,-,-,- -
+,gene_5-partial,3926,4456,8382,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6836635_1__length=857,,,,,,,,,,
+,gene_1-partial,1565,1,1566,-,YP_008059588.1,putative ribonucleotide reductase,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-1",313,PF02867.10 Ribonuc_red_lgC
+,gene_2,1643,1579,3222,-,-,hypothetical protein,-,-,- -
+,gene_3,503,3215,3718,-,-,hypothetical protein,-,-,- -
+,gene_4,488,3718,4206,-,-,hypothetical protein,-,-,- -
+,gene_5,479,4193,4672,-,-,hypothetical protein,-,-,- -
+,gene_6,167,4679,4846,-,-,hypothetical protein,-,-,- -
+,gene_7,152,4921,5073,-,-,hypothetical protein,-,-,- -
+,gene_8,485,5106,5591,-,-,hypothetical protein,-,-,- -
+,gene_9,677,5594,6271,-,YP_007005888.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Bacillus phage BCD7",50.1,- -
+,gene_10,284,6250,6534,-,-,hypothetical protein,-,-,PF04480.7 DUF559
+,gene_11,1001,6491,7492,-,YP_008409510.1,putative RecA,"Viruses dsDNA viruses, no RNA stage Caudovirales Siphoviridae unclassified Siphoviridae Mycobacterium phage DrDrey",123,PF00154.16 RecA
+,gene_12,281,7489,7770,-,-,hypothetical protein,-,-,- -
+,gene_13,236,7760,7996,-,-,hypothetical protein,-,-,- -
+,gene_14,407,7977,8384,-,-,hypothetical protein,-,-,- -
+,gene_15-partial,200,8371,8571,-,YP_007517829.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Podoviridae unclassified Podoviridae Pelagibacter phage HTVC019P",74.7,PF11753.3 DUF3310
+4740_ETNP_6_85_revised_C6836673_1__length=863,,,,,,,,,,
+,gene_1,1259,121,1380,+,YP_009015561.1,putative gp258,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unassigned Myoviridae Bacillus phage G",388,PF07724.9 AAA_2
+,gene_2,254,1377,1631,+,-,hypothetical protein,-,-,- -
+,gene_3,365,1714,2079,+,YP_007183249.1,putative similar to a conserved hypotheical protein ofVibrio cholerae,"Viruses dsDNA viruses, no RNA stage Caudovirales Podoviridae Luz24likevirus unclassified Luz24likevirus Pseudomonas phage MR299-2 Pseudomonas phage vB_PaeP_C1-14_Or Pseudomonas phage vB_PaeP_p2-10_Or1",63.2,PF06094.7 AIG2
+,gene_4,527,2085,2612,+,YP_006986863.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Cronobacter phage vB_CsaM_GAP31",50.1,PF13328.1 HD_4
+,gene_5,299,2729,3028,+,YP_007354550.1,putative thioredoxin,"Viruses dsDNA viruses, no RNA stage Mimiviridae unclassified Mimiviridae Moumouvirus Acanthamoeba polyphaga moumouvirus",61.6,PF00085.15 Thioredoxin
+,gene_6,575,3038,3613,+,-,hypothetical protein,-,-,- -
+,gene_7,782,3778,4560,+,-,hypothetical protein,-,-,PB002572 Pfam-B_2572
+,gene_8,329,4553,4882,+,-,hypothetical protein,-,-,- -
+,gene_9,248,4887,5135,+,-,hypothetical protein,-,-,- -
+,gene_10,260,5111,5371,+,-,hypothetical protein,-,-,- -
+,gene_11,506,5362,5868,+,-,hypothetical protein,-,-,- -
+,gene_12,269,5868,6137,+,-,hypothetical protein,-,-,- -
+,gene_13,251,6112,6363,+,-,hypothetical protein,-,-,- -
+,gene_14,644,6776,7420,+,YP_008059408.1,putative HNH protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HGTV-1",68.2,PF09414.5 RNA_ligase
+,gene_15,245,7420,7665,+,-,hypothetical protein,-,-,- -
+,gene_16,677,7680,8357,+,-,hypothetical protein,-,-,- -
+,gene_17,227,8354,8581,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6836701_1__length=865,,,,,,,,,,
+,gene_1,389,114,503,+,-,hypothetical protein,-,-,- -
+,gene_2,1013,490,1503,+,-,hypothetical protein,-,-,- -
+,gene_3,323,1493,1816,+,-,hypothetical protein,-,-,- -
+,gene_4,3623,1821,5444,+,YP_007517930.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Pelagibacter phage HTVC008M",78.2,- -
+,gene_5,356,5462,5818,+,-,hypothetical protein,-,-,- -
+,gene_6,272,5894,6166,+,-,hypothetical protein,-,-,- -
+,gene_7,1127,6183,7310,+,YP_007379030.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HVTV-1",60.8,- -
+,gene_8,449,7311,7760,+,-,hypothetical protein,-,-,- -
+,gene_9-partial,843,7811,8654,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6836727_1__length=868,,,,,,,,,,
+,gene_1-partial,2059,1,2060,-,-,hypothetical protein,-,-,- -
+,gene_2,569,2060,2629,-,-,hypothetical protein,-,-,- -
+,gene_3,1442,2639,4081,-,-,hypothetical protein,-,-,- -
+,gene_4,188,4091,4279,-,-,hypothetical protein,-,-,- -
+,gene_5,401,4306,4707,-,-,hypothetical protein,-,-,- -
+,gene_6,1922,4721,6643,-,YP_008059168.1,putative tail tube,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-5",53.9,- -
+,gene_7,449,6693,7142,-,-,hypothetical protein,-,-,- -
+,gene_8,1130,7152,8282,-,YP_007379030.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HVTV-1",66.2,- -
+,gene_9,239,8295,8534,-,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6837027_1__length=920,,,,,,,,,,
+,gene_1-partial,1051,1,1052,-,-,hypothetical protein,-,-,- -
+,gene_2,437,1063,1500,-,-,hypothetical protein,-,-,- -
+,gene_3,260,1500,1760,-,-,hypothetical protein,-,-,- -
+,gene_4,1580,1761,3341,-,YP_008059678.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-1",63.2,- -
+,gene_5,386,3355,3741,-,-,hypothetical protein,-,-,- -
+,gene_6,314,3738,4052,-,-,hypothetical protein,-,-,- -
+,gene_7,350,4067,4417,-,-,hypothetical protein,-,-,- -
+,gene_8,521,4467,4988,-,-,hypothetical protein,-,-,- -
+,gene_9,383,5002,5385,-,-,hypothetical protein,-,-,- -
+,gene_10,407,5396,5803,-,-,hypothetical protein,-,-,- -
+,gene_11,1163,5835,6998,-,YP_008059673.1,putative major capsid protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-1",184,- -
+,gene_12,1328,7013,8341,-,YP_007379024.1,putative prohead protease,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HVTV-1",84.7,PF04586.12 Peptidase_U35
+,gene_13-partial,824,8384,9208,-,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6837075_1__length=931,,,,,,,,,,
+,gene_1-partial,135,1,136,-,-,hypothetical protein,-,-,- -
+,gene_2,266,93,359,-,-,hypothetical protein,-,-,- -
+,gene_3,767,367,1134,-,YP_008059125.1,putative AdoMet-MTase,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-5",84.3,PF02086.10 MethyltransfD12
+,gene_4,221,1161,1382,-,-,hypothetical protein,-,-,- -
+,gene_5,362,1379,1741,-,-,hypothetical protein,-,-,- -
+,gene_6,647,1819,2466,-,NP_852568.1,putative replication protein,Viruses unclassified phages Bacillus phage phBC6A52,88.6,- -
+,gene_7,371,2466,2837,-,-,hypothetical protein,-,-,PB001738 Pfam-B_1738
+,gene_8,314,2837,3151,-,YP_008241940.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Siphoviridae unclassified Siphoviridae Cellulophaga phage phi10:1",70.5,PF11325.3 DUF3127
+,gene_9,389,3154,3543,-,-,hypothetical protein,-,-,- -
+,gene_10,257,3540,3797,-,-,hypothetical protein,-,-,- -
+,gene_11,440,3704,4144,-,-,hypothetical protein,-,-,- -
+,gene_12,527,4138,4665,-,YP_007173635.1,putative co-activator of prophage gene expression,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Lactobacillus phage phiAQ113",208,PF02195.13 ParBc
+,gene_13,377,4687,5064,-,-,hypothetical protein,-,-,PF06339.7 Ectoine_synth
+,gene_14,1295,5066,6361,-,YP_007173634.1,putative phosphoadenosine phosphosulfate reductase,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Lactobacillus phage phiAQ113",317,PF11922.3 DUF3440
+,gene_15,752,6364,7116,-,-,hypothetical protein,-,-,- -
+,gene_16,254,7106,7360,-,-,hypothetical protein,-,-,- -
+,gene_17,386,7357,7743,-,-,hypothetical protein,-,-,- -
+,gene_18,227,7747,7974,-,-,hypothetical protein,-,-,- -
+,gene_19,188,8000,8188,-,-,hypothetical protein,-,-,- -
+,gene_20-partial,836,8476,9312,-,YP_004421533.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Siphoviridae unclassified Siphoviridae Synechococcus phage S-CBS2",261,PB001945 Pfam-B_1945
+4740_ETNP_6_85_revised_C6837461_1__length=101,,,,,,,,,,
+,gene_1,869,66,935,-,-,hypothetical protein,-,-,- -
+,gene_2,251,1025,1276,-,-,hypothetical protein,-,-,- -
+,gene_3,224,1917,2141,+,-,hypothetical protein,-,-,- -
+,gene_4,416,2104,2520,+,-,hypothetical protein,-,-,- -
+,gene_5,365,2549,2914,+,-,hypothetical protein,-,-,- -
+,gene_6,470,3103,3573,+,-,hypothetical protein,-,-,- -
+,gene_7,308,3570,3878,+,-,hypothetical protein,-,-,- -
+,gene_8,1448,3965,5413,+,YP_008059213.1,putative terminase large subunit,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HGTV-1",75.5,PF03237.10 Terminase_6
+,gene_9,203,5410,5613,+,-,hypothetical protein,-,-,- -
+,gene_10,299,5623,5922,+,-,hypothetical protein,-,-,- -
+,gene_11,443,5922,6365,+,-,hypothetical protein,-,-,- -
+,gene_12,1901,6365,8266,+,-,hypothetical protein,-,-,PB000372 Pfam-B_372
+,gene_13,986,8288,9274,+,-,hypothetical protein,-,-,- -
+,gene_14-partial,861,9315,10176,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6837545_1__length=103,,,,,,,,,,
+,gene_1-partial,2558,3,2561,+,YP_007517711.1,putative tail tubular protein B,"Viruses dsDNA viruses, no RNA stage Caudovirales Podoviridae unclassified Podoviridae Pelagibacter phage HTVC010P",259,- -
+,gene_2,647,2568,3215,+,-,hypothetical protein,-,-,PB017371 Pfam-B_17371
+,gene_3,1661,3215,4876,+,-,hypothetical protein,-,-,- -
+,gene_4,1493,4876,6369,+,YP_007379020.1,putative zeta toxin,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HVTV-1",65.9,PF06414.7 Zeta_toxin
+,gene_5,158,6305,6463,+,-,hypothetical protein,-,-,- -
+,gene_6,2966,6507,9473,+,YP_007517796.1,putative internal virion protein D,"Viruses dsDNA viruses, no RNA stage Caudovirales Podoviridae unclassified Podoviridae Pelagibacter phage HTVC011P",101,- -
+,gene_7-partial,922,9470,10392,+,YP_007517720.1,putative tail fiber,"Viruses dsDNA viruses, no RNA stage Caudovirales Podoviridae unclassified Podoviridae Pelagibacter phage HTVC010P",79.3,- -
+4740_ETNP_6_85_revised_C6837549_1__length=103,,,,,,,,,,
+,gene_1-partial,1247,1,1248,-,-,hypothetical protein,-,-,- -
+,gene_2,2057,1235,3292,-,YP_008059148.1,putative portal protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-5",137,- -
+,gene_3,425,3296,3721,-,-,hypothetical protein,-,-,- -
+,gene_4,1841,3776,5617,-,YP_008059067.1,putative ribonucleotide reductase,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-5",350,PF02867.10 Ribonuc_red_lgC
+,gene_5,1679,5622,7301,-,YP_164067.1,putative large terminase subunit,"Viruses dsDNA viruses, no RNA stage Caudovirales Siphoviridae unclassified Siphoviridae Pseudomonas phage B3",58.2,- -
+,gene_6,509,7298,7807,-,-,hypothetical protein,-,-,- -
+,gene_7,482,7810,8292,-,-,hypothetical protein,-,-,- -
+,gene_8,482,8289,8771,-,-,hypothetical protein,-,-,- -
+,gene_9,500,8764,9264,-,-,hypothetical protein,-,-,- -
+,gene_10,731,9218,9949,-,-,hypothetical protein,-,-,- -
+,gene_11,302,9916,10218,-,-,hypothetical protein,-,-,PF04480.7 DUF559
+,gene_12-partial,185,10208,10393,-,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6837657_1__length=105,,,,,,,,,,
+,gene_1-partial,896,2,898,+,YP_008058441.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-2",59.3,PF00092.23 VWA
+,gene_2,185,911,1096,+,-,hypothetical protein,-,-,- -
+,gene_3,341,1097,1438,+,-,hypothetical protein,-,-,- -
+,gene_4,236,1422,1658,+,-,hypothetical protein,-,-,- -
+,gene_5,302,1663,1965,+,-,hypothetical protein,-,-,- -
+,gene_6,260,2237,2497,+,-,hypothetical protein,-,-,- -
+,gene_7,245,2545,2790,-,-,hypothetical protein,-,-,- -
+,gene_8,257,2837,3094,+,-,hypothetical protein,-,-,- -
+,gene_9,155,3091,3246,+,-,hypothetical protein,-,-,- -
+,gene_10,134,3239,3373,+,-,hypothetical protein,-,-,- -
+,gene_11,176,3533,3709,+,-,hypothetical protein,-,-,- -
+,gene_12,224,3724,3948,+,-,hypothetical protein,-,-,- -
+,gene_13,305,4095,4400,+,-,hypothetical protein,-,-,- -
+,gene_14,377,4425,4802,-,-,hypothetical protein,-,-,- -
+,gene_15,164,4790,4954,-,-,hypothetical protein,-,-,- -
+,gene_16,389,4935,5324,-,-,hypothetical protein,-,-,- -
+,gene_17,1076,5349,6425,-,YP_008059661.1,putative RadA,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-1",68.9,PF08423.6 Rad51
+,gene_18,1991,6490,8481,-,YP_919062.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Siphoviridae unclassified Siphoviridae Archaeal BJ1 virus",151,PF00493.18 MCM
+,gene_19,305,8468,8773,-,-,hypothetical protein,-,-,- -
+,gene_20,809,9028,9837,-,-,hypothetical protein,-,-,- -
+,gene_21,320,10141,10461,-,-,hypothetical protein,-,-,- -
+,gene_22,122,10448,10570,-,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6837789_1__length=109,,,,,,,,,,
+,gene_1-partial,193,1,194,-,-,hypothetical protein,-,-,- -
+,gene_2,581,191,772,-,-,hypothetical protein,-,-,PF04017.7 DUF366
+,gene_3,812,804,1616,-,-,hypothetical protein,-,-,- -
+,gene_4,731,1610,2341,-,YP_004324309.1,putative methyltransferase,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Synechococcus phage S-SSM7",117,- -
+,gene_5,1688,2354,4042,-,YP_007674417.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Siphoviridae unclassified Siphoviridae Synechococcus phage S-SKS1",191,PF03016.10 Exostosin
+,gene_6,734,4039,4773,-,-,hypothetical protein,-,-,- -
+,gene_7,827,4823,5650,-,YP_004894588.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Mimiviridae unclassified Mimiviridae Megavirus chiliensis",74.3,- -
+,gene_8,566,5665,6231,-,YP_007877929.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA phages Cyanophage Syn30",79,PF13578.1 Methyltransf_24
+,gene_9,656,6218,6874,-,-,hypothetical protein,-,-,PF03407.11 Nucleotid_trans
+,gene_10,728,6871,7599,-,YP_007518022.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Pelagibacter phage HTVC008M",82,- -
+,gene_11,797,7571,8368,-,YP_002225111.1,putative gp234,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Mycobacterium phage Myrna",62.8,- -
+,gene_12,758,8365,9123,-,-,hypothetical protein,-,-,PF13521.1 AAA_28
+,gene_13,755,9139,9894,-,YP_007378978.1,putative radical SAM family-like protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HVTV-1",129,PF13394.1 Fer4_14
+,gene_14,731,9945,10676,+,YP_006989815.1,putative PhoH-like protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Siphoviridae unclassified Siphoviridae Caulobacter phage CcrSwift",116,PF02562.11 PhoH
+,gene_15-partial,281,10673,10954,-,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6837831_1__length=111,,,,,,,,,,
+,gene_1,314,196,510,+,-,hypothetical protein,-,-,- -
+,gene_2,224,507,731,+,-,hypothetical protein,-,-,- -
+,gene_3,662,1086,1748,-,-,hypothetical protein,-,-,- -
+,gene_4,392,1839,2231,+,-,hypothetical protein,-,-,PF00924.13 MS_channel
+,gene_5,182,2252,2434,+,-,hypothetical protein,-,-,PB014576 Pfam-B_14576
+,gene_6,449,2427,2876,+,-,hypothetical protein,-,-,PF05618.6 Zn_protease
+,gene_7,749,2885,3634,+,YP_004322705.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Synechococcus phage S-ShM2",62,PF13759.1 2OG-FeII_Oxy_5
+,gene_8,557,3631,4188,-,-,hypothetical protein,-,-,- -
+,gene_9,662,4197,4859,-,YP_007673450.1,putative GTP cyclohydrolase,"Viruses dsDNA viruses, no RNA stage Caudovirales Siphoviridae unclassified Siphoviridae Cellulophaga phage phiST",217,PF01227.17 GTP_cyclohydroI
+,gene_10,611,4912,5523,+,YP_001950111.1,putative sulfotransferase-like protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Ralstonia phage RSL1",58.2,PF03567.9 Sulfotransfer_2
+,gene_11,1085,5520,6605,+,-,hypothetical protein,-,-,- -
+,gene_12,440,6614,7054,+,-,hypothetical protein,-,-,- -
+,gene_13,512,7044,7556,+,-,hypothetical protein,-,-,- -
+,gene_14,851,7594,8445,+,YP_007673452.1,putative 6-pyruvoyl tetrahydrobiopterin synthase,"Viruses dsDNA viruses, no RNA stage Caudovirales Siphoviridae unclassified Siphoviridae Cellulophaga phage phiST",114,PF01242.14 PTPS
+,gene_15,191,8446,8637,+,-,hypothetical protein,-,-,- -
+,gene_16,707,8616,9323,-,YP_009006252.1,putative PhoH-like protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae Tevenvirinae Schizot4likevirus unclassified Schizot4likevirus Vibrio phage VH7D",115,PF02562.11 PhoH
+,gene_17,743,9404,10147,+,YP_007378978.1,putative radical SAM family-like protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HVTV-1",148,PF13394.1 Fer4_14
+,gene_18,854,10177,11031,+,-,hypothetical protein,-,-,PF08795.5 DUF1796
+4740_ETNP_6_85_revised_C6837903_1__length=112,,,,,,,,,,
+,gene_1,2051,277,2328,-,YP_008058373.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-2",53.1,PF03161.8 LAGLIDADG_2
+,gene_2,995,2510,3505,-,-,hypothetical protein,-,-,- -
+,gene_3,566,3502,4068,-,-,hypothetical protein,-,-,- -
+,gene_4,182,4190,4372,+,-,hypothetical protein,-,-,- -
+,gene_5,188,4383,4571,+,-,hypothetical protein,-,-,- -
+,gene_6,269,4607,4876,+,-,hypothetical protein,-,-,- -
+,gene_7,281,4878,5159,+,-,hypothetical protein,-,-,- -
+,gene_8,485,5191,5676,+,-,hypothetical protein,-,-,- -
+,gene_9,308,5673,5981,+,-,hypothetical protein,-,-,- -
+,gene_10,227,6218,6445,+,-,hypothetical protein,-,-,- -
+,gene_11,722,6507,7229,+,-,hypothetical protein,-,-,- -
+,gene_12,500,7229,7729,+,-,hypothetical protein,-,-,- -
+,gene_13,482,7708,8190,+,-,hypothetical protein,-,-,- -
+,gene_14,512,9031,9543,+,-,hypothetical protein,-,-,- -
+,gene_15,314,9591,9905,+,-,hypothetical protein,-,-,- -
+,gene_16,317,9905,10222,+,-,hypothetical protein,-,-,- -
+,gene_17,431,10238,10669,+,-,hypothetical protein,-,-,- -
+,gene_18-partial,527,10730,11257,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6837965_1__length=114,,,,,,,,,,
+,gene_1,176,128,304,-,-,hypothetical protein,-,-,- -
+,gene_2,185,301,486,-,-,hypothetical protein,-,-,- -
+,gene_3,569,596,1165,-,-,hypothetical protein,-,-,- -
+,gene_4,341,1149,1490,-,NP_835682.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Rhodothermus phage RM378",66.6,- -
+,gene_5,296,1480,1776,-,-,hypothetical protein,-,-,- -
+,gene_6,266,1776,2042,-,-,hypothetical protein,-,-,- -
+,gene_7,191,2044,2235,-,-,hypothetical protein,-,-,- -
+,gene_8,251,2232,2483,-,-,hypothetical protein,-,-,- -
+,gene_9,419,2557,2976,-,YP_008059280.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HGTV-1",58.9,- -
+,gene_10,245,3009,3254,-,-,hypothetical protein,-,-,- -
+,gene_11,362,3266,3628,-,-,hypothetical protein,-,-,- -
+,gene_12,284,3631,3915,-,-,hypothetical protein,-,-,- -
+,gene_13,260,3980,4240,-,-,hypothetical protein,-,-,- -
+,gene_14,200,4237,4437,-,-,hypothetical protein,-,-,- -
+,gene_15,704,4397,5101,-,YP_008240729.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Podoviridae unclassified Podoviridae Cellulophaga phage phi4:1",75.9,- -
+,gene_16,218,5106,5324,-,-,hypothetical protein,-,-,- -
+,gene_17,215,5327,5542,-,-,hypothetical protein,-,-,- -
+,gene_18,284,5630,5914,-,-,hypothetical protein,-,-,- -
+,gene_19,194,5942,6136,-,-,hypothetical protein,-,-,- -
+,gene_20,248,6158,6406,-,-,hypothetical protein,-,-,- -
+,gene_21,239,6476,6715,-,-,hypothetical protein,-,-,- -
+,gene_22,230,6720,6950,-,-,hypothetical protein,-,-,- -
+,gene_23,221,6952,7173,-,-,hypothetical protein,-,-,- -
+,gene_24,236,7669,7905,+,-,hypothetical protein,-,-,- -
+,gene_25,758,7907,8665,+,-,hypothetical protein,-,-,- -
+,gene_26,335,8658,8993,+,-,hypothetical protein,-,-,- -
+,gene_27,566,8997,9563,+,-,hypothetical protein,-,-,- -
+,gene_28,1604,9564,11168,+,YP_007002934.1,putative terminase,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae Mulikevirus unclassified Mu-like viruses Haemophilus phage SuMu",119,PF03237.10 Terminase_6
+,gene_29-partial,192,11277,11469,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6838283_1__length=126,,,,,,,,,,
+,gene_1-partial,464,3,467,+,-,hypothetical protein,-,-,- -
+,gene_2,449,467,916,+,-,hypothetical protein,-,-,- -
+,gene_3,1784,951,2735,+,YP_008059168.1,putative tail tube,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-5",54.7,- -
+,gene_4,362,2747,3109,+,-,hypothetical protein,-,-,- -
+,gene_5,203,3154,3357,+,-,hypothetical protein,-,-,- -
+,gene_6,1076,3360,4436,+,-,hypothetical protein,-,-,- -
+,gene_7,455,4440,4895,+,-,hypothetical protein,-,-,- -
+,gene_8,3467,4899,8366,+,YP_004300297.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses Mavirus",88.2,PF13884.1 Peptidase_S74
+,gene_9,404,8398,8802,+,-,hypothetical protein,-,-,- -
+,gene_10,494,8771,9265,+,-,hypothetical protein,-,-,- -
+,gene_11,1238,9268,10506,+,YP_007005911.1,putative replicative DNA helicase,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Bacillus phage BCD7",102,PF03796.10 DnaB_C
+,gene_12,221,10490,10711,+,-,hypothetical protein,-,-,- -
+,gene_13,917,10671,11588,+,YP_007005909.1,putative DNA primase,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Bacillus phage BCD7",63.9,PF13662.1 Toprim_4
+,gene_14,731,11599,12330,+,-,hypothetical protein,-,-,- -
+,gene_15-partial,247,12401,12648,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6838475_1__length=135,,,,,,,,,,
+,gene_1,317,147,464,+,-,hypothetical protein,-,-,- -
+,gene_2,1022,457,1479,+,-,hypothetical protein,-,-,PF01510.20 Amidase_2
+,gene_3,182,1489,1671,+,-,hypothetical protein,-,-,- -
+,gene_4,1370,1672,3042,+,YP_008059293.1,putative thymidylate synthase,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HGTV-1",67.8,PF02511.10 Thy1
+,gene_5,194,3083,3277,+,-,hypothetical protein,-,-,- -
+,gene_6,662,3252,3914,+,-,hypothetical protein,-,-,- -
+,gene_7,980,3901,4881,+,-,hypothetical protein,-,-,- -
+,gene_8,464,4882,5346,+,-,hypothetical protein,-,-,- -
+,gene_9,314,5348,5662,+,-,hypothetical protein,-,-,- -
+,gene_10,209,5672,5881,+,-,hypothetical protein,-,-,- -
+,gene_11,266,5878,6144,+,-,hypothetical protein,-,-,- -
+,gene_12,194,6141,6335,+,-,hypothetical protein,-,-,- -
+,gene_13,422,6337,6759,+,-,hypothetical protein,-,-,- -
+,gene_14,311,6782,7093,+,-,hypothetical protein,-,-,- -
+,gene_15,266,7289,7555,+,-,hypothetical protein,-,-,- -
+,gene_16,170,7657,7827,+,-,hypothetical protein,-,-,- -
+,gene_17,272,7811,8083,+,-,hypothetical protein,-,-,- -
+,gene_18,152,8159,8311,+,-,hypothetical protein,-,-,- -
+,gene_19,239,8298,8537,+,-,hypothetical protein,-,-,- -
+,gene_20,263,8560,8823,+,-,hypothetical protein,-,-,- -
+,gene_21,356,8825,9181,+,-,hypothetical protein,-,-,- -
+,gene_22,980,9190,10170,+,-,hypothetical protein,-,-,- -
+,gene_23,353,10224,10577,+,-,hypothetical protein,-,-,- -
+,gene_24,329,10577,10906,+,-,hypothetical protein,-,-,- -
+,gene_25,1256,11054,12310,+,-,hypothetical protein,-,-,- -
+,gene_26,146,12313,12459,+,-,hypothetical protein,-,-,- -
+,gene_27,1037,12452,13489,+,-,hypothetical protein,-,-,- -
+,gene_28-partial,71,13489,13560,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6838519_1__length=138,,,,,,,,,,
+,gene_1-partial,1074,1,1075,-,-,hypothetical protein,-,-,- -
+,gene_2,278,1057,1335,-,-,hypothetical protein,-,-,- -
+,gene_3,386,1328,1714,-,-,hypothetical protein,-,-,PB005704 Pfam-B_5704
+,gene_4,1364,1898,3262,-,YP_001427148.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Phycodnaviridae Chlorovirus Acanthocystis turfacea Chlorella virus 1",62.8,PF00534.15 Glycos_transf_1
+,gene_5,221,3286,3507,-,-,hypothetical protein,-,-,- -
+,gene_6,455,3559,4014,-,-,hypothetical protein,-,-,- -
+,gene_7,2225,4409,6634,-,YP_009021128.1,putative archaeal DNA polymerase I,"Viruses dsDNA viruses, no RNA stage Iridoviridae unclassified Iridoviridae Anopheles minimus irodovirus",69.7,PF00136.16 DNA_pol_B
+,gene_8,326,6735,7061,-,-,hypothetical protein,-,-,PF01176.14 eIF-1a
+,gene_9,1382,7042,8424,-,NP_861624.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HF1",85.1,- -
+,gene_10,731,8421,9152,-,-,hypothetical protein,-,-,- -
+,gene_11,203,9127,9330,-,-,hypothetical protein,-,-,- -
+,gene_12,272,9379,9651,-,-,hypothetical protein,-,-,- -
+,gene_13,302,9651,9953,-,-,hypothetical protein,-,-,- -
+,gene_14,329,9946,10275,-,-,hypothetical protein,-,-,- -
+,gene_15,320,10184,10504,-,-,hypothetical protein,-,-,- -
+,gene_16,170,10501,10671,-,-,hypothetical protein,-,-,- -
+,gene_17,224,10671,10895,-,-,hypothetical protein,-,-,- -
+,gene_18,323,10888,11211,-,-,hypothetical protein,-,-,- -
+,gene_19,500,11310,11810,-,-,hypothetical protein,-,-,- -
+,gene_20,1109,12097,13206,-,YP_009010751.1,putative DNA methyltransferase,"Viruses dsDNA viruses, no RNA stage Caudovirales Siphoviridae unclassified Siphoviridae Croceibacter phage P2559Y",238,PF00145.12 DNA_methylase
+,gene_21,146,13203,13349,-,-,hypothetical protein,-,-,- -
+,gene_22-partial,254,13566,13820,-,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6838767_1__length=155,,,,,,,,,,
+,gene_1,506,104,610,+,YP_008058373.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-2",59.7,PF02195.13 ParBc
+,gene_2,638,611,1249,+,-,hypothetical protein,-,-,- -
+,gene_3,1718,1326,3044,+,YP_004421723.1,putative large terminase subunit,"Viruses dsDNA viruses, no RNA stage Caudovirales Siphoviridae unclassified Siphoviridae Synechococcus phage S-CBS3",124,PF05876.7 Terminase_GpA
+,gene_4,725,3156,3881,+,-,hypothetical protein,-,-,- -
+,gene_5,239,3916,4155,+,-,hypothetical protein,-,-,- -
+,gene_6,1487,4146,5633,+,YP_004421725.1,putative lambda-like phage portal protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Siphoviridae unclassified Siphoviridae Synechococcus phage S-CBS3",118,PF05136.8 Phage_portal_2
+,gene_7,155,5630,5785,+,-,hypothetical protein,-,-,- -
+,gene_8,1817,5785,7602,+,-,hypothetical protein,-,-,- -
+,gene_9,380,7613,7993,+,-,hypothetical protein,-,-,- -
+,gene_10,926,8003,8929,+,-,hypothetical protein,-,-,PB004598 Pfam-B_4598
+,gene_11,341,9002,9343,+,-,hypothetical protein,-,-,- -
+,gene_12,482,9347,9829,+,-,hypothetical protein,-,-,- -
+,gene_13,368,9917,10285,+,-,hypothetical protein,-,-,- -
+,gene_14,605,10285,10890,+,-,hypothetical protein,-,-,- -
+,gene_15,2807,10880,13687,+,YP_004957590.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Siphoviridae unclassified Siphoviridae Vibrio phage SIO-2",179,PF10145.4 PhageMin_Tail
+,gene_16,659,13692,14351,+,-,hypothetical protein,-,-,- -
+,gene_17-partial,1246,14352,15598,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6838875_1__length=166,,,,,,,,,,
+,gene_1-partial,121,1,122,-,-,hypothetical protein,-,-,- -
+,gene_2,176,131,307,-,-,hypothetical protein,-,-,- -
+,gene_3,245,424,669,-,-,hypothetical protein,-,-,- -
+,gene_4,185,656,841,-,-,hypothetical protein,-,-,- -
+,gene_5,392,828,1220,-,-,hypothetical protein,-,-,- -
+,gene_6,266,1220,1486,-,-,hypothetical protein,-,-,- -
+,gene_7,644,1487,2131,-,YP_418234.1,putative thymidylate kinase,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae Phikzlikevirus Pseudomonas phage EL",105,PF02223.12 Thymidylate_kin
+,gene_8,260,2158,2418,-,-,hypothetical protein,-,-,- -
+,gene_9,746,2421,3167,-,-,hypothetical protein,-,-,PF00557.19 Peptidase_M24
+,gene_10,251,3167,3418,-,-,hypothetical protein,-,-,- -
+,gene_11,290,3415,3705,-,-,hypothetical protein,-,-,- -
+,gene_12,1277,3714,4991,-,YP_006987226.1,putative PhoH family protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Cronobacter phage vB_CsaM_GAP32",211,PF02562.11 PhoH
+,gene_13,461,5012,5473,-,-,hypothetical protein,-,-,- -
+,gene_14,365,5478,5843,-,-,hypothetical protein,-,-,- -
+,gene_15,3767,5840,9607,-,YP_008059067.1,putative ribonucleotide reductase,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-5",234,PF02867.10 Ribonuc_red_lgC
+,gene_16,620,9609,10229,-,-,hypothetical protein,-,-,PF04545.11 Sigma70_r4
+,gene_17,491,10226,10717,-,-,hypothetical protein,-,-,- -
+,gene_18,2603,10710,13313,-,YP_004782263.1,putative SpoVR,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Thermus phage TMA",54.3,PF04293.8 SpoVR
+,gene_19,1169,13306,14475,-,YP_874069.1,putative conserved bacterial protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Thermus phage phiYS40",90.5,PF04285.7 DUF444
+,gene_20,170,14477,14647,-,-,hypothetical protein,-,-,- -
+,gene_21,1928,14647,16575,-,YP_874072.1,putative serine kinase,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Thermus phage phiYS40",370,PF08298.6 AAA_PrkA
+4740_ETNP_6_85_revised_C6839069_1__length=193,,,,,,,,,,
+,gene_1,422,1358,1780,+,-,hypothetical protein,-,-,- -
+,gene_2,281,1755,2036,+,-,hypothetical protein,-,-,- -
+,gene_3,770,2848,3618,+,-,hypothetical protein,-,-,- -
+,gene_4,338,3756,4094,+,-,hypothetical protein,-,-,- -
+,gene_5,548,4208,4756,+,YP_007236845.1,putative phosphoesterase,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Pseudomonas phage vB_PaeM_C2-10_Ab1",164,PB001772 Pfam-B_1772
+,gene_6,212,5444,5656,+,-,hypothetical protein,-,-,- -
+,gene_7,224,5646,5870,+,-,hypothetical protein,-,-,- -
+,gene_8,809,6371,7180,+,-,hypothetical protein,-,-,- -
+,gene_9,257,7360,7617,+,-,hypothetical protein,-,-,- -
+,gene_10,188,7766,7954,+,-,hypothetical protein,-,-,- -
+,gene_11,587,8045,8632,+,-,hypothetical protein,-,-,- -
+,gene_12,167,9486,9653,+,-,hypothetical protein,-,-,- -
+,gene_13,215,9863,10078,+,-,hypothetical protein,-,-,- -
+,gene_14,281,10154,10435,+,-,hypothetical protein,-,-,- -
+,gene_15,485,10432,10917,+,YP_004324347.1,putative RIIA-RIIB membrane-associated protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Synechococcus phage S-SSM7",94,PF01327.16 Pep_deformylase
+,gene_16,242,11057,11299,+,-,hypothetical protein,-,-,- -
+,gene_17,440,11292,11732,+,-,hypothetical protein,-,-,- -
+,gene_18,215,11834,12049,+,-,hypothetical protein,-,-,- -
+,gene_19,236,12312,12548,+,-,hypothetical protein,-,-,- -
+,gene_20,230,12974,13204,+,-,hypothetical protein,-,-,- -
+,gene_21,299,13315,13614,+,-,hypothetical protein,-,-,- -
+,gene_22,1097,13611,14708,+,YP_006987687.1,putative ATP-dependent DNA ligase,"Viruses dsDNA viruses, no RNA stage Caudovirales Podoviridae Phieco32likevirus unclassified Phieco32likevirus Cronobacter phage vB_CsaP_GAP52",230,PF01068.16 DNA_ligase_A_M
+,gene_23,1286,14724,16010,+,YP_006988469.1,putative AAA+ ATPase and BCS1 domain protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Siphoviridae unclassified Siphoviridae Caulobacter phage CcrColossus",150,PF08740.6 BCS1_N
+,gene_24,320,17017,17337,+,-,hypothetical protein,-,-,- -
+,gene_25,1727,17414,19141,+,YP_008059305.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HGTV-1",159,PF05731.6 TROVE
+4740_ETNP_6_85_revised_C6839089_1__length=198,,,,,,,,,,
+,gene_1-partial,877,1,878,-,-,hypothetical protein,-,-,PF05065.8 Phage_capsid
+,gene_2,650,888,1538,-,YP_009010475.1,putative prohead protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Siphoviridae unclassified Siphoviridae Geobacillus phage GBK2",69.3,PF04586.12 Peptidase_U35
+,gene_3,2060,1535,3595,-,YP_009010474.1,putative portal protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Siphoviridae unclassified Siphoviridae Geobacillus phage GBK2",160,PF04860.7 Phage_portal
+,gene_4,341,3859,4200,-,-,hypothetical protein,-,-,- -
+,gene_5,1016,4216,5232,-,YP_008059213.1,putative terminase large subunit,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HGTV-1",80.1,PF03237.10 Terminase_6
+,gene_6,482,5330,5812,-,YP_008409990.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Siphoviridae unclassified Siphoviridae Mycobacterium phage Reprobate",52,- -
+,gene_7,299,5812,6111,-,-,hypothetical protein,-,-,- -
+,gene_8,890,6101,6991,-,YP_003969507.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae Tevenvirinae T4likevirus unclassified T4-like viruses Aeromonas phage phiAS5",317,- -
+,gene_9,200,6981,7181,-,-,hypothetical protein,-,-,- -
+,gene_10,638,7178,7816,-,-,hypothetical protein,-,-,- -
+,gene_11,206,7806,8012,-,-,hypothetical protein,-,-,- -
+,gene_12,410,8009,8419,-,-,hypothetical protein,-,-,- -
+,gene_13,929,8681,9610,+,-,hypothetical protein,-,-,PF12224.3 Amidoligase_2
+,gene_14,239,10101,10340,+,-,hypothetical protein,-,-,- -
+,gene_15,284,10421,10705,+,-,hypothetical protein,-,-,- -
+,gene_16,377,10794,11171,+,-,hypothetical protein,-,-,- -
+,gene_17,878,11252,12130,+,YP_007010514.1,putative amidotransferase,"Viruses dsDNA viruses, no RNA stage Caudovirales Podoviridae unclassified Podoviridae Salinivibrio phage CW02",70.9,PF13522.1 GATase_6
+,gene_18,326,12516,12842,+,-,hypothetical protein,-,-,- -
+,gene_19,281,12845,13126,+,YP_009032359.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Siphoviridae unclassified Siphoviridae Enterobacteria phage 9g",50.1,- -
+,gene_20,1022,13277,14299,+,-,hypothetical protein,-,-,PF01527.15 HTH_Tnp_1
+,gene_21,974,14309,15283,+,YP_009052511.1,hypothetical protein,Viruses unclassified phages environmental samples uncultured phage crAssphage,90.1,PF06067.6 DUF932
+,gene_22,464,15276,15740,+,-,hypothetical protein,-,-,- -
+,gene_23,233,15730,15963,+,-,hypothetical protein,-,-,- -
+,gene_24,896,16002,16898,+,-,hypothetical protein,-,-,- -
+,gene_25,248,16946,17194,+,-,hypothetical protein,-,-,- -
+,gene_26,1286,17191,18477,+,-,hypothetical protein,-,-,PF13481.1 AAA_25
+,gene_27,404,18456,18860,+,-,hypothetical protein,-,-,- -
+,gene_28,176,19126,19302,-,-,hypothetical protein,-,-,- -
+,gene_29,182,19330,19512,-,-,hypothetical protein,-,-,- -
+,gene_30,218,19487,19705,-,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6839227_1__length=241,,,,,,,,,,
+,gene_1,284,424,708,-,-,hypothetical protein,-,-,- -
+,gene_2,503,723,1226,-,NP_899407.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae Tevenvirinae Schizot4likevirus Vibrio phage KVP40",66.2,PB002366 Pfam-B_2366
+,gene_3,326,1697,2023,-,-,hypothetical protein,-,-,- -
+,gene_4,215,2027,2242,-,-,hypothetical protein,-,-,- -
+,gene_5,167,2279,2446,-,-,hypothetical protein,-,-,- -
+,gene_6,239,2690,2929,-,-,hypothetical protein,-,-,- -
+,gene_7,254,3020,3274,-,-,hypothetical protein,-,-,- -
+,gene_8,263,3267,3530,-,-,hypothetical protein,-,-,- -
+,gene_9,353,3517,3870,-,-,hypothetical protein,-,-,- -
+,gene_10,167,3867,4034,-,-,hypothetical protein,-,-,- -
+,gene_11,539,4270,4809,-,-,hypothetical protein,-,-,- -
+,gene_12,992,5269,6261,-,-,hypothetical protein,-,-,PF01368.15 DHH
+,gene_13,260,6565,6825,-,-,hypothetical protein,-,-,- -
+,gene_14,488,6922,7410,-,YP_009006122.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae Tevenvirinae Schizot4likevirus unclassified Schizot4likevirus Vibrio phage VH7D",65.5,PB002366 Pfam-B_2366
+,gene_15,254,7519,7773,-,-,hypothetical protein,-,-,- -
+,gene_16,416,9228,9644,-,-,hypothetical protein,-,-,- -
+,gene_17,317,9653,9970,-,-,hypothetical protein,-,-,- -
+,gene_18,356,9945,10301,-,-,hypothetical protein,-,-,- -
+,gene_19,536,10314,10850,-,-,hypothetical protein,-,-,- -
+,gene_20,1064,10843,11907,-,YP_004324310.1,putative NAD+ synthetase,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Synechococcus phage S-SSM7",80.1,PF02540.12 NAD_synthase
+,gene_21,878,11920,12798,-,-,hypothetical protein,-,-,PF00149.23 Metallophos
+,gene_22,1040,13124,14164,-,YP_008058525.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HRTV-5",54.3,PF01145.20 Band_7
+,gene_23,230,14177,14407,-,-,hypothetical protein,-,-,- -
+,gene_24,326,14407,14733,-,-,hypothetical protein,-,-,- -
+,gene_25,425,15379,15804,-,-,hypothetical protein,-,-,- -
+,gene_26,344,16274,16618,-,-,hypothetical protein,-,-,- -
+,gene_27,2780,16755,19535,-,-,hypothetical protein,-,-,- -
+,gene_28,1163,19695,20858,-,-,hypothetical protein,-,-,- -
+,gene_29,200,20945,21145,-,-,hypothetical protein,-,-,- -
+,gene_30,509,21142,21651,-,YP_009015186.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Cronobacter phage CR9",65.5,PB017296 Pfam-B_17296
+,gene_31,479,21846,22325,-,YP_003358953.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Deftia phage phiW-14",95.9,PF08719.6 DUF1768
+,gene_32,293,22322,22615,-,NP_899361.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae Tevenvirinae Schizot4likevirus Vibrio phage KVP40",51.2,PF14216.1 DUF4326
+,gene_33,482,22698,23180,-,-,hypothetical protein,-,-,- -
+,gene_34,200,23173,23373,-,-,hypothetical protein,-,-,- -
+,gene_35,494,23486,23980,-,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6839351_1__length=292,,,,,,,,,,
+,gene_1-partial,244,1,245,-,-,hypothetical protein,-,-,- -
+,gene_2,407,327,734,-,-,hypothetical protein,-,-,- -
+,gene_3,350,736,1086,-,-,hypothetical protein,-,-,- -
+,gene_4,389,1089,1478,-,-,hypothetical protein,-,-,- -
+,gene_5,323,1479,1802,-,-,hypothetical protein,-,-,- -
+,gene_6,371,1933,2304,-,-,hypothetical protein,-,-,- -
+,gene_7,776,2391,3167,-,-,hypothetical protein,-,-,- -
+,gene_8,1583,3181,4764,-,-,hypothetical protein,-,-,- -
+,gene_9,431,4761,5192,-,-,hypothetical protein,-,-,- -
+,gene_10,383,5202,5585,-,-,hypothetical protein,-,-,- -
+,gene_11,908,5633,6541,-,YP_001468712.1,putative gp8,"Viruses dsDNA viruses, no RNA stage Caudovirales Siphoviridae unclassified Siphoviridae Listeria phage B054",60.8,PF09950.4 DUF2184
+,gene_12,434,6553,6987,-,-,hypothetical protein,-,-,- -
+,gene_13,1316,6987,8303,-,YP_008126179.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA phages Vibrio phage pYD38-A",53.5,- -
+,gene_14,2012,8336,10348,-,YP_008858639.1,putative head morphogenesis protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Paenibacillus phage Davies",58.2,PF06381.6 DUF1073
+,gene_15,209,10392,10601,-,-,hypothetical protein,-,-,- -
+,gene_16,461,10646,11107,-,-,hypothetical protein,-,-,- -
+,gene_17,215,11107,11322,-,-,hypothetical protein,-,-,- -
+,gene_18,284,11312,11596,-,-,hypothetical protein,-,-,- -
+,gene_19,674,11596,12270,-,-,hypothetical protein,-,-,- -
+,gene_20,1703,12267,13970,-,-,hypothetical protein,-,-,PF03237.10 Terminase_6
+,gene_21,188,14249,14437,-,-,hypothetical protein,-,-,- -
+,gene_22,575,14450,15025,-,-,hypothetical protein,-,-,- -
+,gene_23,482,15042,15524,-,-,hypothetical protein,-,-,- -
+,gene_24,203,15540,15743,-,-,hypothetical protein,-,-,- -
+,gene_25,392,16138,16530,-,-,hypothetical protein,-,-,- -
+,gene_26,251,16535,16786,-,-,hypothetical protein,-,-,- -
+,gene_27,236,16840,17076,-,-,hypothetical protein,-,-,- -
+,gene_28,278,17218,17496,-,-,hypothetical protein,-,-,- -
+,gene_29,230,17493,17723,-,-,hypothetical protein,-,-,- -
+,gene_30,197,17788,17985,-,-,hypothetical protein,-,-,- -
+,gene_31,314,18051,18365,-,-,hypothetical protein,-,-,- -
+,gene_32,314,18367,18681,-,-,hypothetical protein,-,-,- -
+,gene_33,128,18678,18806,-,-,hypothetical protein,-,-,- -
+,gene_34,137,18816,18953,-,-,hypothetical protein,-,-,- -
+,gene_35,323,18950,19273,-,-,hypothetical protein,-,-,- -
+,gene_36,209,19270,19479,-,-,hypothetical protein,-,-,- -
+,gene_37,257,19428,19685,-,-,hypothetical protein,-,-,- -
+,gene_38,203,19678,19881,-,-,hypothetical protein,-,-,- -
+,gene_39,209,19878,20087,-,-,hypothetical protein,-,-,- -
+,gene_40,143,20089,20232,-,-,hypothetical protein,-,-,- -
+,gene_41,245,20207,20452,-,-,hypothetical protein,-,-,- -
+,gene_42,179,20466,20645,-,-,hypothetical protein,-,-,- -
+,gene_43,173,20638,20811,-,-,hypothetical protein,-,-,- -
+,gene_44,197,20911,21108,-,-,hypothetical protein,-,-,- -
+,gene_45,260,21110,21370,-,-,hypothetical protein,-,-,- -
+,gene_46,164,21372,21536,-,-,hypothetical protein,-,-,- -
+,gene_47,194,22078,22272,-,-,hypothetical protein,-,-,- -
+,gene_48,284,22817,23101,-,-,hypothetical protein,-,-,- -
+,gene_49,590,23692,24282,-,-,hypothetical protein,-,-,- -
+,gene_50,959,24332,25291,-,YP_004508581.1,putative DNA-cytosine methyltransferase,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Synechococcus phage S-CRM01",177,PF00145.12 DNA_methylase
+,gene_51,494,25285,25779,-,YP_008083102.1,putative adenine methyltransferase,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HSTV-1",87,PF02195.13 ParBc
+,gene_52,170,25769,25939,-,-,hypothetical protein,-,-,- -
+,gene_53,218,26026,26244,-,-,hypothetical protein,-,-,- -
+,gene_54,155,26241,26396,-,-,hypothetical protein,-,-,- -
+,gene_55,218,26393,26611,-,-,hypothetical protein,-,-,- -
+,gene_56,470,26592,27062,-,-,hypothetical protein,-,-,- -
+,gene_57,254,27216,27470,-,-,hypothetical protein,-,-,- -
+,gene_58,197,27458,27655,-,-,hypothetical protein,-,-,- -
+,gene_59,437,27657,28094,-,-,hypothetical protein,-,-,- -
+,gene_60,191,28305,28496,-,-,hypothetical protein,-,-,- -
+,gene_61,197,28493,28690,-,-,hypothetical protein,-,-,- -
+,gene_62,254,28677,28931,-,-,hypothetical protein,-,-,- -
+,gene_63-partial,281,28995,29276,-,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_C6839425_1__length=375,,,,,,,,,,
+,gene_1-partial,188,1,189,+,-,hypothetical protein,-,-,- -
+,gene_2,479,189,668,+,-,hypothetical protein,-,-,- -
+,gene_3,1775,858,2633,+,YP_008857370.1,putative tRNA nucleotidyltransferase,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Enterobacteria phage 4MG",108,PF01743.15 PolyA_pol
+,gene_4,194,2643,2837,+,-,hypothetical protein,-,-,- -
+,gene_5,428,2841,3269,+,-,hypothetical protein,-,-,- -
+,gene_6,161,3241,3402,+,-,hypothetical protein,-,-,- -
+,gene_7,743,3599,4342,+,YP_003970040.1,putative ribonuclease HII,"Viruses dsDNA viruses, no RNA stage Mimiviridae Cafeteriavirus Cafeteria roenbergensis virus Cafeteria roenbergensis virus BV-PW1",83.2,PF01351.13 RNase_HII
+,gene_8,272,4333,4605,+,-,hypothetical protein,-,-,PF03884.9 DUF329
+,gene_9,356,4595,4951,-,-,hypothetical protein,-,-,- -
+,gene_10,1016,5080,6096,+,YP_009015423.1,putative gp120,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unassigned Myoviridae Bacillus phage G",173,PF00478.20 IMPDH
+,gene_11,932,6262,7194,+,-,hypothetical protein,-,-,- -
+,gene_12,194,7191,7385,+,-,hypothetical protein,-,-,- -
+,gene_13,1154,7411,8565,+,YP_008059411.1,putative AdoMet-MTase,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HGTV-1",79,PF00145.12 DNA_methylase
+,gene_14,647,8558,9205,+,-,hypothetical protein,-,-,- -
+,gene_15,470,9205,9675,+,-,hypothetical protein,-,-,PB009381 Pfam-B_9381
+,gene_16,1904,9677,11581,+,YP_009015555.1,putative gp252,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unassigned Myoviridae Bacillus phage G",353,PF00204.20 DNA_gyraseB
+,gene_17,755,11591,12346,+,-,hypothetical protein,-,-,- -
+,gene_18,506,12343,12849,+,-,hypothetical protein,-,-,- -
+,gene_19,233,12852,13085,+,-,hypothetical protein,-,-,- -
+,gene_20,1055,13024,14079,+,YP_009012098.1,putative gp201,"Viruses dsDNA viruses, no RNA stage Caudovirales Siphoviridae unclassified Siphoviridae Mycobacterium phage Courthouse",205,PF01580.13 FtsK_SpoIIIE
+,gene_21,593,14081,14674,+,YP_002333627.1,putative primase,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses Abalone shriveling syndrome-associated virus",54.7,PF01807.15 zf-CHC2
+,gene_22,1208,14671,15879,+,YP_009015659.1,putative gp356,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unassigned Myoviridae Bacillus phage G",105,PF00149.23 Metallophos
+,gene_23,2147,15876,18023,+,YP_006907345.1,putative exonuclease,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae Spounavirinae Spounalikevirus unclassified SPO1-like viruses Bacillus phage Bastille",80.1,PF13476.1 AAA_23
+,gene_24,509,18057,18566,+,YP_007676920.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae Spounavirinae Spounalikevirus unclassified SPO1-like viruses Bacillus phage vB_BceM-Bc431v3",57,- -
+,gene_25,302,18711,19013,+,-,hypothetical protein,-,-,- -
+,gene_26,902,19018,19920,+,-,hypothetical protein,-,-,PF03174.8 CHB_HEX_C
+,gene_27,824,19930,20754,+,YP_007005272.1,putative RecB family exonuclease,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Campylobacter phage CP21",52,PF12705.2 PDDEXK_1
+,gene_28,1550,20763,22313,+,-,hypothetical protein,-,-,- -
+,gene_29,1373,22321,23694,+,-,hypothetical protein,-,-,PF05697.8 Trigger_N
+,gene_30,266,23660,23926,+,-,hypothetical protein,-,-,- -
+,gene_31,206,23923,24129,+,-,hypothetical protein,-,-,- -
+,gene_32,299,24129,24428,+,-,hypothetical protein,-,-,- -
+,gene_33,3329,24428,27757,+,YP_008050911.1,putative DNA polymerase III subunit alpha,"Viruses dsDNA viruses, no RNA stage Caudovirales Siphoviridae unclassified Siphoviridae Streptomyces phage Lika",456,PF07733.7 DNA_pol3_alpha
+,gene_34,740,27777,28517,+,-,hypothetical protein,-,-,- -
+,gene_35,281,28514,28795,+,-,hypothetical protein,-,-,- -
+,gene_36,515,28788,29303,+,-,hypothetical protein,-,-,- -
+,gene_37,605,29343,29948,+,YP_009015680.1,putative gp377,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unassigned Myoviridae Bacillus phage G",103,- -
+,gene_38,584,30064,30648,+,-,hypothetical protein,-,-,- -
+,gene_39,185,30658,30843,+,-,hypothetical protein,-,-,- -
+,gene_40,602,30843,31445,+,-,hypothetical protein,-,-,- -
+,gene_41,590,31452,32042,+,-,hypothetical protein,-,-,PF02075.12 RuvC
+,gene_42,155,32026,32181,+,-,hypothetical protein,-,-,- -
+,gene_43,938,32182,33120,+,YP_007354262.1,putative DnaJ-like protein,"Viruses dsDNA viruses, no RNA stage Mimiviridae unclassified Mimiviridae Moumouvirus Acanthamoeba polyphaga moumouvirus",89.4,PF00226.26 DnaJ
+,gene_44,1139,33104,34243,+,YP_008409510.1,putative RecA,"Viruses dsDNA viruses, no RNA stage Caudovirales Siphoviridae unclassified Siphoviridae Mycobacterium phage DrDrey",152,PF00154.16 RecA
+,gene_45,326,34244,34570,+,-,hypothetical protein,-,-,- -
+,gene_46,713,34563,35276,+,YP_001429727.1,putative dnaG primase,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Bacillus phage 0305phi8-36",80.5,PF13662.1 Toprim_4
+,gene_47,434,35284,35718,+,-,hypothetical protein,-,-,PB000370 Pfam-B_370
+,gene_48-partial,1647,35896,37543,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_scaffold11543_1__lengt,,,,,,,,,,
+,gene_1,725,42,767,+,YP_008059213.1,putative terminase large subunit,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HGTV-1",58.5,PF03237.10 Terminase_6
+,gene_2,134,760,894,+,-,hypothetical protein,-,-,- -
+,gene_3,365,894,1259,+,-,hypothetical protein,-,-,- -
+,gene_4,632,1260,1892,+,-,hypothetical protein,-,-,- -
+,gene_5-partial,103,1915,2018,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_scaffold12750_1__lengt,,,,,,,,,,
+,gene_1,1352,68,1420,-,YP_008059665.1,putative terminase large subunit,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-1",189,PF04466.8 Terminase_3
+,gene_2,692,1410,2102,-,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_scaffold15057_1__lengt,,,,,,,,,,
+,gene_1-partial,550,1,551,-,-,hypothetical protein,-,-,- -
+,gene_2,206,557,763,-,-,hypothetical protein,-,-,- -
+,gene_3,1118,768,1886,-,-,hypothetical protein,-,-,- -
+,gene_4,1292,1888,3180,-,-,hypothetical protein,-,-,- -
+,gene_5,695,3191,3886,-,-,hypothetical protein,-,-,- -
+,gene_6,629,3889,4518,-,-,hypothetical protein,-,-,- -
+,gene_7,671,4533,5204,-,-,hypothetical protein,-,-,- -
+,gene_8,215,5211,5426,-,-,hypothetical protein,-,-,- -
+,gene_9,383,5435,5818,-,-,hypothetical protein,-,-,- -
+,gene_10,305,5828,6133,-,-,hypothetical protein,-,-,- -
+,gene_11,353,6206,6559,-,-,hypothetical protein,-,-,- -
+,gene_12,356,6568,6924,-,-,hypothetical protein,-,-,- -
+,gene_13-partial,1016,6935,7951,-,YP_008059160.1,putative major capsid protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-5",68.6,- -
+4740_ETNP_6_85_revised_scaffold15099_3__lengt,,,,,,,,,,
+,gene_1-partial,412,1,413,-,-,hypothetical protein,-,-,- -
+,gene_2,530,413,943,-,YP_009008176.1,putative 2OG-Fe(II) oxygenase,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae Tevenvirinae T4likevirus unclassified T4-like viruses Synechococcus phage S-MbCM7",97.4,PF13640.1 2OG-FeII_Oxy_3
+,gene_3,689,940,1629,-,YP_007379119.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HSTV-2",109,- -
+,gene_4,614,1622,2236,-,YP_007677394.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Synechococcus phage S-SSM4",57.4,PF13759.1 2OG-FeII_Oxy_5
+,gene_5,617,2220,2837,-,-,hypothetical protein,-,-,PF13759.1 2OG-FeII_Oxy_5
+4740_ETNP_6_85_revised_scaffold15146_5__lengt,,,,,,,,,,
+,gene_1-partial,1199,3,1202,+,NP_861626.1,putative similar to YonJ,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HF1",54.3,PB001945 Pfam-B_1945
+,gene_2,260,1237,1497,+,-,hypothetical protein,-,-,- -
+,gene_3,191,1497,1688,+,-,hypothetical protein,-,-,- -
+,gene_4,224,1688,1912,+,-,hypothetical protein,-,-,- -
+,gene_5,224,1909,2133,+,-,hypothetical protein,-,-,- -
+,gene_6,275,2364,2639,+,-,hypothetical protein,-,-,- -
+,gene_7,302,2636,2938,+,-,hypothetical protein,-,-,- -
+,gene_8,218,3050,3268,+,-,hypothetical protein,-,-,- -
+,gene_9,542,3431,3973,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_scaffold15231_1__lengt,,,,,,,,,,
+,gene_1-partial,529,1,530,-,-,hypothetical protein,-,-,- -
+,gene_2,173,601,774,-,-,hypothetical protein,-,-,- -
+,gene_3,146,822,968,-,-,hypothetical protein,-,-,- -
+,gene_4,839,978,1817,-,YP_008059221.1,putative major capsid protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HGTV-1",65.1,PF05065.8 Phage_capsid
+,gene_5,416,1819,2235,-,-,hypothetical protein,-,-,PF09956.4 DUF2190
+,gene_6-partial,260,2250,2510,-,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_scaffold15377_1__lengt,,,,,,,,,,
+,gene_1-partial,4153,1,4154,-,-,hypothetical protein,-,-,- -
+,gene_2,536,4155,4691,-,-,hypothetical protein,-,-,- -
+,gene_3,1430,4746,6176,-,-,hypothetical protein,-,-,- -
+,gene_4,191,6177,6368,-,-,hypothetical protein,-,-,- -
+,gene_5,374,6407,6781,-,-,hypothetical protein,-,-,- -
+,gene_6,2075,6807,8882,-,-,hypothetical protein,-,-,- -
+,gene_7,434,8924,9358,-,-,hypothetical protein,-,-,- -
+,gene_8,1133,9358,10491,-,YP_008059678.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-1",60.5,- -
+4740_ETNP_6_85_revised_scaffold15645_4__lengt,,,,,,,,,,
+,gene_1,758,70,828,-,-,hypothetical protein,-,-,PF13521.1 AAA_28
+,gene_2,764,845,1609,-,YP_008059630.1,putative QueE,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-1",124,PF13394.1 Fer4_14
+,gene_3-partial,448,1662,2110,+,YP_006988343.1,putative PhoH-like protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Siphoviridae unclassified Siphoviridae Caulobacter phage CcrColossus",73.9,PF02562.11 PhoH
+4740_ETNP_6_85_revised_scaffold16473_2__lengt,,,,,,,,,,
+,gene_1-partial,365,3,368,+,-,hypothetical protein,-,-,- -
+,gene_2,890,474,1364,+,YP_008059213.1,putative terminase large subunit,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HGTV-1",64.7,PF03237.10 Terminase_6
+,gene_3,377,1364,1741,+,-,hypothetical protein,-,-,- -
+,gene_4,590,1741,2331,+,-,hypothetical protein,-,-,- -
+,gene_5,1070,2331,3401,+,-,hypothetical protein,-,-,- -
+,gene_6,1229,3423,4652,+,-,hypothetical protein,-,-,- -
+,gene_7,185,4649,4834,+,-,hypothetical protein,-,-,- -
+,gene_8,356,4809,5165,+,-,hypothetical protein,-,-,- -
+,gene_9,152,5162,5314,+,-,hypothetical protein,-,-,- -
+,gene_10,398,5352,5750,+,-,hypothetical protein,-,-,- -
+,gene_11,863,5751,6614,+,-,hypothetical protein,-,-,PF05065.8 Phage_capsid
+,gene_12,146,6617,6763,+,-,hypothetical protein,-,-,- -
+,gene_13,197,6741,6938,+,-,hypothetical protein,-,-,- -
+,gene_14,170,6991,7161,+,-,hypothetical protein,-,-,- -
+,gene_15,1388,7196,8584,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_scaffold17027_2__lengt,,,,,,,,,,
+,gene_1-partial,371,3,374,+,-,hypothetical protein,-,-,- -
+,gene_2,287,340,627,-,-,hypothetical protein,-,-,- -
+,gene_3,398,642,1040,+,-,hypothetical protein,-,-,- -
+,gene_4,302,1042,1344,+,YP_008059349.1,putative thioredoxin,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HGTV-1",62,PF00085.15 Thioredoxin
+,gene_5,344,1368,1712,+,-,hypothetical protein,-,-,- -
+,gene_6,314,1714,2028,+,-,hypothetical protein,-,-,- -
+,gene_7,332,2094,2426,+,-,hypothetical protein,-,-,- -
+,gene_8,1430,2465,3895,+,YP_004061637.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Phycodnaviridae Prasinovirus unclassified Prasinovirus Ostreococcus lucimarinus virus OlV1",57,PF12799.2 LRR_4
+,gene_9,152,3882,4034,+,-,hypothetical protein,-,-,- -
+,gene_10,236,4070,4306,+,-,hypothetical protein,-,-,- -
+,gene_11,797,4502,5299,+,YP_008770566.1,putative acetyltransferase,"Viruses dsDNA viruses, no RNA stage Caudovirales Siphoviridae unclassified Siphoviridae Bacillus phage Riggi",56.6,PB001248 Pfam-B_1248
+,gene_12,686,5392,6078,+,-,hypothetical protein,-,-,- -
+,gene_13,905,6075,6980,-,-,hypothetical protein,-,-,- -
+,gene_14,2513,7046,9559,-,YP_007007224.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Enterobacteria phage vB_KleM-RaK2",448,PF07724.9 AAA_2
+,gene_15,446,9699,10145,+,-,hypothetical protein,-,-,PF13619.1 KTSC
+,gene_16,155,10213,10368,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_scaffold17279_1__lengt,,,,,,,,,,
+,gene_1-partial,667,1,668,-,YP_008059213.1,putative terminase large subunit,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HGTV-1",62.8,PF03237.10 Terminase_6
+,gene_2,551,1343,1894,-,-,hypothetical protein,-,-,PF00145.12 DNA_methylase
+,gene_3,275,1891,2166,-,-,hypothetical protein,-,-,- -
+,gene_4,149,2163,2312,-,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_scaffold18740_1__lengt,,,,,,,,,,
+,gene_1-partial,128,1,129,+,-,hypothetical protein,-,-,- -
+,gene_2,362,126,488,+,-,hypothetical protein,-,-,- -
+,gene_3,584,489,1073,+,YP_008059213.1,putative terminase large subunit,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HGTV-1",80.5,- -
+,gene_4-partial,778,1136,1914,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_scaffold19589_1__lengt,,,,,,,,,,
+,gene_1,401,275,676,+,-,hypothetical protein,-,-,- -
+,gene_2,212,639,851,+,-,hypothetical protein,-,-,- -
+,gene_3,206,950,1156,+,-,hypothetical protein,-,-,- -
+,gene_4,566,1095,1661,+,-,hypothetical protein,-,-,- -
+,gene_5,278,1630,1908,+,-,hypothetical protein,-,-,- -
+,gene_6,1397,1883,3280,+,YP_008059213.1,putative terminase large subunit,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HGTV-1",166,PF03237.10 Terminase_6
+,gene_7,1262,3337,4599,+,NP_542601.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halorubrum phage HF2",68.2,PF04860.7 Phage_portal
+,gene_8,272,4599,4871,+,-,hypothetical protein,-,-,- -
+,gene_9,605,4873,5478,+,YP_008059219.1,putative prohead protease,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HGTV-1",69.3,PF04586.12 Peptidase_U35
+,gene_10-partial,107,5481,5588,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_scaffold19842_1__lengt,,,,,,,,,,
+,gene_1-partial,155,2,157,+,-,hypothetical protein,-,-,- -
+,gene_2,1244,150,1394,+,-,hypothetical protein,-,-,- -
+,gene_3,716,1398,2114,+,-,hypothetical protein,-,-,- -
+,gene_4,437,2111,2548,+,YP_006383810.1,putative dUTP diphosphatase,Viruses unclassified phages Acinetobacter bacteriophage AP22,121,PF00692.14 dUTPase
+,gene_5-partial,501,2552,3053,+,YP_008059651.1,putative replication factor C small subunit,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-1",160,PF00004.24 AAA
+4740_ETNP_6_85_revised_scaffold21999_1__lengt,,,,,,,,,,
+,gene_1,719,89,808,+,YP_008083063.1,putative head maturation protease,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HSTV-1",54.3,PB005816 Pfam-B_5816
+,gene_2,170,805,975,+,-,hypothetical protein,-,-,- -
+,gene_3-partial,300,972,1272,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_scaffold22075_1__lengt,,,,,,,,,,
+,gene_1,497,141,638,+,YP_007674975.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA phages Cyanophage KBS-S-2A",63.2,PF07484.7 Collar
+,gene_2,539,653,1192,+,-,hypothetical protein,-,-,- -
+,gene_3,1061,1216,2277,+,YP_009043911.1,putative tail fiber protein,Viruses unclassified phages Vibrio phage X29,60.5,PF07484.7 Collar
+,gene_4,545,2298,2843,+,-,hypothetical protein,-,-,- -
+,gene_5,545,2947,3492,+,YP_007001745.1,putative 2OG-Fe(II) oxygenase,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae Tevenvirinae T4likevirus unclassified T4-like viruses Synechococcus phage S-MbCM6",80.9,- -
+,gene_6,644,3497,4141,+,YP_009008176.1,putative 2OG-Fe(II) oxygenase,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae Tevenvirinae T4likevirus unclassified T4-like viruses Synechococcus phage S-MbCM7",80.9,PF13640.1 2OG-FeII_Oxy_3
+,gene_7,239,4317,4556,+,YP_007674985.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA phages Cyanophage KBS-S-2A",70.1,PF01844.18 HNH
+,gene_8,155,4557,4712,-,-,hypothetical protein,-,-,- -
+,gene_9,260,4764,5024,+,-,hypothetical protein,-,-,- -
+,gene_10,350,5167,5517,+,-,hypothetical protein,-,-,- -
+,gene_11,350,5996,6346,-,-,hypothetical protein,-,-,- -
+,gene_12,398,6345,6743,+,-,hypothetical protein,-,-,- -
+,gene_13,1259,6825,8084,+,YP_004421508.1,putative lysozyme,"Viruses dsDNA viruses, no RNA stage Caudovirales Siphoviridae unclassified Siphoviridae Synechococcus phage S-CBS2",110,PF00959.14 Phage_lysozyme
+,gene_14,218,8104,8322,+,-,hypothetical protein,-,-,- -
+,gene_15,239,8355,8594,+,-,hypothetical protein,-,-,PF13392.1 HNH_3
+,gene_16,464,8652,9116,+,-,hypothetical protein,-,-,- -
+,gene_17,566,9281,9847,-,YP_003097375.1,putative 2OG-Fe(II) oxygenase superfamily like protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae Tevenvirinae T4likevirus unclassified T4-like viruses Synechococcus phage S-RSM4",91.7,- -
+,gene_18,566,9854,10420,-,-,hypothetical protein,-,-,- -
+,gene_19,2807,10362,13169,-,NP_795676.1,putative DNA primase/helicase,Viruses unclassified phages Streptococcus pyogenes phage 315.6,92.4,- -
+,gene_20,725,13218,13943,-,YP_008059247.1,putative PD-(D/E)XK nuclease,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HGTV-1",51.2,- -
+,gene_21,320,14023,14343,-,-,hypothetical protein,-,-,- -
+,gene_22,545,14324,14869,-,-,hypothetical protein,-,-,- -
+,gene_23,272,14868,15140,+,-,hypothetical protein,-,-,- -
+,gene_24,854,15212,16066,-,-,hypothetical protein,-,-,- -
+,gene_25,644,16098,16742,-,-,hypothetical protein,-,-,- -
+,gene_26,569,16696,17265,-,-,hypothetical protein,-,-,PF13384.1 HTH_23
+,gene_27-partial,1481,17447,18928,-,-,hypothetical protein,-,-,PB014730 Pfam-B_14730
+4740_ETNP_6_85_revised_scaffold22287_1__lengt,,,,,,,,,,
+,gene_1-partial,1978,1,1979,-,YP_004893966.1,putative tRNA nucleotidyl transferase,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Salmonella phage PVP-SE1",135,PF01743.15 PolyA_pol
+,gene_2,1964,1960,3924,-,YP_008059148.1,putative portal protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-5",130,PF04860.7 Phage_portal
+,gene_3,476,3927,4403,-,-,hypothetical protein,-,-,- -
+,gene_4-partial,968,4470,5438,-,NP_861655.1,putative ribonucleotide reductase,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HF1",170,PF02867.10 Ribonuc_red_lgC
+4740_ETNP_6_85_revised_scaffold22532_1__lengt,,,,,,,,,,
+,gene_1-partial,281,1,282,-,-,hypothetical protein,-,-,- -
+,gene_2,701,333,1034,-,-,hypothetical protein,-,-,- -
+,gene_3,140,1038,1178,-,-,hypothetical protein,-,-,- -
+,gene_4,1358,1175,2533,-,YP_008059155.1,putative zeta toxin and ParB nuclease domain protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-5",59.7,PF06414.7 Zeta_toxin
+,gene_5-partial,479,2559,3038,-,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_scaffold23177_1__lengt,,,,,,,,,,
+,gene_1,245,84,329,+,-,hypothetical protein,-,-,- -
+,gene_2,350,438,788,+,-,hypothetical protein,-,-,- -
+,gene_3,137,788,925,+,-,hypothetical protein,-,-,- -
+,gene_4,182,959,1141,+,-,hypothetical protein,-,-,- -
+,gene_5,905,1134,2039,+,YP_004251250.1,putative DNA ligase,"Viruses dsDNA viruses, no RNA stage Caudovirales Podoviridae Autographivirinae T7likevirus unclassified T7-like viruses Vibrio phage ICP3",63.2,PF01068.16 DNA_ligase_A_M
+,gene_6,1076,2036,3112,+,YP_008058445.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-2",53.1,PF07728.9 AAA_5
+,gene_7,377,3115,3492,+,-,hypothetical protein,-,-,- -
+,gene_8-partial,249,3468,3717,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_scaffold23585_1__lengt,,,,,,,,,,
+,gene_1-partial,278,1,279,+,-,hypothetical protein,-,-,- -
+,gene_2,260,270,530,+,-,hypothetical protein,-,-,- -
+,gene_3,440,588,1028,+,YP_008318449.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales unclassified Caudovirales Bacillus phage phiNIT1",59.7,- -
+,gene_4,263,1258,1521,+,-,hypothetical protein,-,-,- -
+,gene_5,182,1502,1684,+,-,hypothetical protein,-,-,- -
+,gene_6,209,1799,2008,+,-,hypothetical protein,-,-,- -
+,gene_7,281,2023,2304,-,-,hypothetical protein,-,-,- -
+,gene_8,311,2361,2672,+,-,hypothetical protein,-,-,- -
+,gene_9-partial,702,2674,3376,+,YP_007379001.1,putative replication factor C small subunit,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HVTV-1",50.1,PF05496.7 RuvB_N
+4740_ETNP_6_85_revised_scaffold23758_1__lengt,,,,,,,,,,
+,gene_1-partial,1616,3,1619,+,YP_008059067.1,putative ribonucleotide reductase,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-5",318,PF02867.10 Ribonuc_red_lgC
+,gene_2,446,1673,2119,+,-,hypothetical protein,-,-,- -
+,gene_3,1967,2122,4089,+,YP_008059666.1,putative portal protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-1",141,PF04860.7 Phage_portal
+,gene_4,3752,4073,7825,+,YP_009042441.1,putative tRNA nucleotidyltransferase,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Cronobacter phage CR8",150,PF01743.15 PolyA_pol
+,gene_5,1331,7957,9288,+,YP_004934628.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Siphoviridae unclassified Siphoviridae Synechococcus phage S-CBS1",82,PB001945 Pfam-B_1945
+,gene_6,620,9295,9915,+,-,hypothetical protein,-,-,- -
+,gene_7,206,9929,10135,+,-,hypothetical protein,-,-,- -
+,gene_8,827,10310,11137,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_scaffold23791_1__lengt,,,,,,,,,,
+,gene_1-partial,182,3,185,+,-,hypothetical protein,-,-,- -
+,gene_2,869,195,1064,+,YP_009007846.1,putative tail fiber protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Podoviridae unclassified Podoviridae Pseudomonas phage TL",61.6,- -
+,gene_3,323,1590,1913,+,-,hypothetical protein,-,-,- -
+,gene_4,623,2133,2756,+,YP_004324319.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Synechococcus phage S-SSM7",63.9,PF13759.1 2OG-FeII_Oxy_5
+,gene_5,533,2791,3324,+,YP_004323078.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Synechococcus phage S-SM1",114,PF13759.1 2OG-FeII_Oxy_5
+,gene_6,740,3393,4133,+,YP_008060022.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HRTV-7",125,- -
+,gene_7,662,4130,4792,+,YP_003097374.1,putative 2OG-Fe(II) oxygenase superfamily like protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae Tevenvirinae T4likevirus unclassified T4-like viruses Synechococcus phage S-RSM4",97.1,PF13640.1 2OG-FeII_Oxy_3
+,gene_8,512,4810,5322,+,-,hypothetical protein,-,-,- -
+,gene_9,839,5334,6173,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_scaffold24105_1__lengt,,,,,,,,,,
+,gene_1,338,153,491,+,-,hypothetical protein,-,-,- -
+,gene_2,218,501,719,+,-,hypothetical protein,-,-,- -
+,gene_3,1133,729,1862,+,YP_008059678.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-1",52.8,- -
+,gene_4,449,1863,2312,+,-,hypothetical protein,-,-,- -
+,gene_5-partial,1241,2350,3591,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_scaffold24649_1__lengt,,,,,,,,,,
+,gene_1-partial,486,1,487,-,-,hypothetical protein,-,-,- -
+,gene_2,1073,492,1565,-,-,hypothetical protein,-,-,- -
+,gene_3,221,1583,1804,-,-,hypothetical protein,-,-,- -
+,gene_4,389,1804,2193,-,-,hypothetical protein,-,-,- -
+,gene_5,1829,2211,4040,-,-,hypothetical protein,-,-,- -
+,gene_6,437,4092,4529,-,-,hypothetical protein,-,-,- -
+,gene_7-partial,773,4529,5302,-,YP_007379030.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HVTV-1",67,- -
+4740_ETNP_6_85_revised_scaffold24976_1__lengt,,,,,,,,,,
+,gene_1,1394,15,1409,+,YP_007379024.1,putative prohead protease,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HVTV-1",77.4,PF04586.12 Peptidase_U35
+,gene_2,1130,1412,2542,+,YP_008059673.1,putative major capsid protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-1",203,PF05065.8 Phage_capsid
+,gene_3,437,2584,3021,+,-,hypothetical protein,-,-,- -
+,gene_4,380,3031,3411,+,-,hypothetical protein,-,-,- -
+,gene_5,284,3421,3705,+,-,hypothetical protein,-,-,- -
+,gene_6,419,3717,4136,+,-,hypothetical protein,-,-,- -
+,gene_7,296,4142,4438,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_scaffold25000_1__lengt,,,,,,,,,,
+,gene_1-partial,581,2,583,+,YP_008060355.1,putative tail tube,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HHTV-2",59.3,- -
+,gene_2,377,606,983,+,-,hypothetical protein,-,-,- -
+,gene_3,143,1052,1195,+,-,hypothetical protein,-,-,- -
+,gene_4,1352,1199,2551,+,-,hypothetical protein,-,-,- -
+,gene_5,578,2555,3133,+,-,hypothetical protein,-,-,- -
+,gene_6,4292,3142,7434,+,YP_005087391.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales unclassified Caudovirales Cyanophage P-SSP2",109,PF13884.1 Peptidase_S74
+,gene_7,209,7424,7633,+,-,hypothetical protein,-,-,- -
+,gene_8,383,7621,8004,+,-,hypothetical protein,-,-,- -
+,gene_9,551,7992,8543,+,-,hypothetical protein,-,-,PF04542.9 Sigma70_r2
+,gene_10,458,8527,8985,+,-,hypothetical protein,-,-,- -
+,gene_11,272,8969,9241,+,-,hypothetical protein,-,-,- -
+,gene_12,1256,9242,10498,+,YP_007005911.1,putative replicative DNA helicase,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Bacillus phage BCD7",112,PF03796.10 DnaB_C
+,gene_13,176,10504,10680,+,-,hypothetical protein,-,-,- -
+,gene_14,863,10680,11543,+,YP_003084253.1,putative DNA primase,"Viruses dsDNA viruses, no RNA stage Caudovirales Siphoviridae unclassified Siphoviridae Cyanophage PSS2",79.3,PF13662.1 Toprim_4
+,gene_15,701,11563,12264,+,-,hypothetical protein,-,-,- -
+,gene_16,2018,12274,14292,+,YP_007003448.1,putative DNA polymerase,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Bacillus phage SP10",127,PF00476.15 DNA_pol_A
+,gene_17,497,14286,14783,+,-,hypothetical protein,-,-,- -
+,gene_18,275,14780,15055,+,YP_007517829.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Podoviridae unclassified Podoviridae Pelagibacter phage HTVC019P",70.9,PF11753.3 DUF3310
+,gene_19,230,15036,15266,+,-,hypothetical protein,-,-,- -
+,gene_20,287,15266,15553,+,-,hypothetical protein,-,-,- -
+,gene_21,947,15543,16490,+,YP_007673437.1,putative recombinase A,"Viruses dsDNA viruses, no RNA stage Caudovirales Siphoviridae unclassified Siphoviridae Cellulophaga phage phiST",139,PF00154.16 RecA
+,gene_22,299,16477,16776,+,-,hypothetical protein,-,-,PF04480.7 DUF559
+,gene_23,683,16746,17429,+,-,hypothetical protein,-,-,- -
+,gene_24,728,17426,18154,+,-,hypothetical protein,-,-,- -
+,gene_25,473,18151,18624,+,-,hypothetical protein,-,-,- -
+,gene_26,467,18624,19091,+,-,hypothetical protein,-,-,PF02075.12 RuvC
+,gene_27,506,19078,19584,+,-,hypothetical protein,-,-,- -
+,gene_28,506,19585,20091,+,-,hypothetical protein,-,-,- -
+,gene_29-partial,484,20081,20565,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_scaffold25052_1__lengt,,,,,,,,,,
+,gene_1-partial,192,1,193,-,-,hypothetical protein,-,-,- -
+,gene_2,263,203,466,-,-,hypothetical protein,-,-,- -
+,gene_3,713,567,1280,-,-,hypothetical protein,-,-,- -
+,gene_4-partial,458,1389,1847,-,YP_007379025.1,putative major capsid protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HVTV-1",72.8,- -
+4740_ETNP_6_85_revised_scaffold25671_1__lengt,,,,,,,,,,
+,gene_1-partial,461,2,463,+,YP_004346989.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Marseilleviridae unassigned Marseilleviridae Lausannevirus",79.3,PF13884.1 Peptidase_S74
+,gene_2,227,464,691,+,-,hypothetical protein,-,-,- -
+,gene_3,248,738,986,+,-,hypothetical protein,-,-,- -
+,gene_4,1121,1000,2121,+,YP_007379030.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HVTV-1",67,- -
+,gene_5,437,2121,2558,+,-,hypothetical protein,-,-,- -
+,gene_6,1814,2623,4437,+,YP_007379033.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HVTV-1",57,- -
+,gene_7,371,4464,4835,+,-,hypothetical protein,-,-,- -
+,gene_8,266,4835,5101,+,-,hypothetical protein,-,-,- -
+,gene_9,2120,5101,7221,+,-,hypothetical protein,-,-,- -
+,gene_10,521,7237,7758,+,-,hypothetical protein,-,-,- -
+,gene_11,3446,7770,11216,+,-,hypothetical protein,-,-,- -
+,gene_12,386,11219,11605,+,-,hypothetical protein,-,-,- -
+,gene_13,206,11648,11854,+,-,hypothetical protein,-,-,- -
+,gene_14,620,11841,12461,+,-,hypothetical protein,-,-,PF04542.9 Sigma70_r2
+,gene_15,479,12458,12937,+,-,hypothetical protein,-,-,- -
+,gene_16,227,12870,13097,+,-,hypothetical protein,-,-,- -
+,gene_17,1262,13104,14366,+,YP_007005911.1,putative replicative DNA helicase,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Bacillus phage BCD7",107,PF03796.10 DnaB_C
+,gene_18,188,14388,14576,+,-,hypothetical protein,-,-,- -
+,gene_19,872,14573,15445,+,YP_007005909.1,putative DNA primase,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Bacillus phage BCD7",59.3,PF01807.15 zf-CHC2
+4740_ETNP_6_85_revised_scaffold25983_1__lengt,,,,,,,,,,
+,gene_1-partial,817,1,818,-,-,hypothetical protein,-,-,PF04860.7 Phage_portal
+,gene_2,662,820,1482,-,-,hypothetical protein,-,-,- -
+,gene_3,422,1484,1906,-,-,hypothetical protein,-,-,- -
+,gene_4,365,1908,2273,-,-,hypothetical protein,-,-,- -
+,gene_5,1235,2279,3514,-,YP_008059213.1,putative terminase large subunit,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HGTV-1",191,PF03237.10 Terminase_6
+,gene_6,206,4232,4438,-,-,hypothetical protein,-,-,- -
+,gene_7,386,4557,4943,-,-,hypothetical protein,-,-,- -
+,gene_8,239,5043,5282,-,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_scaffold26081_2__lengt,,,,,,,,,,
+,gene_1-partial,638,2,640,+,YP_003212854.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Phycodnaviridae unclassified Phycodnaviridae Ostreococcus tauri virus 1",125,PF02562.11 PhoH
+,gene_2,191,623,814,-,-,hypothetical protein,-,-,- -
+,gene_3,758,819,1577,-,-,hypothetical protein,-,-,PF13521.1 AAA_28
+,gene_4,770,1598,2368,-,YP_007378978.1,putative radical SAM family-like protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HVTV-1",141,PF13394.1 Fer4_14
+,gene_5,164,2325,2489,-,-,hypothetical protein,-,-,- -
+,gene_6,275,2573,2848,-,-,hypothetical protein,-,-,- -
+,gene_7,125,2857,2982,-,-,hypothetical protein,-,-,- -
+,gene_8-partial,59,3174,3233,-,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_scaffold2610_2__length,,,,,,,,,,
+,gene_1-partial,534,1,535,-,YP_008059234.1,putative baseplate J-like protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HGTV-1",55.1,- -
+,gene_2,1886,545,2431,-,YP_002300365.1,putative gp14.1,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae Spounavirinae Spounalikevirus Bacillus phage SPO1",68.9,- -
+,gene_3,1256,2428,3684,-,-,hypothetical protein,-,-,- -
+,gene_4-partial,1178,3684,4862,-,YP_002300361.1,putative gp12.1,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae Spounavirinae Spounalikevirus Bacillus phage SPO1",53.1,PB016417 Pfam-B_16417
+4740_ETNP_6_85_revised_scaffold26244_4__lengt,,,,,,,,,,
+,gene_1,1604,11,1615,-,YP_008059305.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HGTV-1",215,PF05731.6 TROVE
+,gene_2,239,1631,1870,-,-,hypothetical protein,-,-,- -
+,gene_3,200,1870,2070,-,-,hypothetical protein,-,-,- -
+,gene_4,320,2845,3165,-,-,hypothetical protein,-,-,- -
+,gene_5,188,3158,3346,-,-,hypothetical protein,-,-,- -
+,gene_6,761,3356,4117,-,-,hypothetical protein,-,-,- -
+,gene_7,521,4099,4620,-,-,hypothetical protein,-,-,- -
+,gene_8,248,4620,4868,-,-,hypothetical protein,-,-,- -
+,gene_9,560,4858,5418,-,-,hypothetical protein,-,-,PF13580.1 SIS_2
+,gene_10,167,5412,5579,-,-,hypothetical protein,-,-,- -
+,gene_11,1028,5757,6785,-,-,hypothetical protein,-,-,PF00288.21 GHMP_kinases_N
+,gene_12,230,7016,7246,-,-,hypothetical protein,-,-,- -
+,gene_13,1025,7227,8252,-,YP_214501.1,putative nucleotide sugar epimerase,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae Tevenvirinae T4likevirus unclassified T4-like viruses Prochlorococcus phage P-SSM2",148,PF01370.16 Epimerase
+,gene_14,137,8249,8386,-,-,hypothetical protein,-,-,- -
+,gene_15,548,8376,8924,-,YP_009021565.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Siphoviridae unclassified Siphoviridae Microbacterium phage vB_MoxS-ISF9",88.2,PF11753.3 DUF3310
+,gene_16-partial,647,9065,9712,-,YP_214494.1,putative glycosyltransferase family 1,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae Tevenvirinae T4likevirus unclassified T4-like viruses Prochlorococcus phage P-SSM2",119,PF00534.15 Glycos_transf_1
+4740_ETNP_6_85_revised_scaffold26335_2__lengt,,,,,,,,,,
+,gene_1-partial,383,3,386,+,-,hypothetical protein,-,-,- -
+,gene_2,278,396,674,+,-,hypothetical protein,-,-,- -
+,gene_3,1571,687,2258,+,YP_008059672.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-1",80.5,PF04586.12 Peptidase_U35
+,gene_4,227,2338,2565,+,-,hypothetical protein,-,-,- -
+,gene_5,254,2768,3022,+,NP_996657.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Podoviridae Bppunalikevirus unclassified Bpp-1-like viruses Bordetella phage BIP-1",67.4,PF11753.3 DUF3310
+,gene_6,164,3003,3167,+,-,hypothetical protein,-,-,- -
+,gene_7,152,3295,3447,+,-,hypothetical protein,-,-,- -
+,gene_8,185,3666,3851,+,-,hypothetical protein,-,-,- -
+,gene_9,452,4003,4455,+,-,hypothetical protein,-,-,- -
+,gene_10,329,6104,6433,+,-,hypothetical protein,-,-,- -
+,gene_11,170,6430,6600,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_scaffold26485_2__lengt,,,,,,,,,,
+,gene_1-partial,155,1,156,+,-,hypothetical protein,-,-,- -
+,gene_2,176,158,334,+,-,hypothetical protein,-,-,- -
+,gene_3,317,345,662,-,-,hypothetical protein,-,-,- -
+,gene_4,1526,652,2178,-,YP_006906634.1,putative terminase large subunit,"Viruses dsDNA viruses, no RNA stage Caudovirales Siphoviridae unclassified Siphoviridae Salmonella phage SSU5",73.9,- -
+,gene_5,689,2117,2806,-,-,hypothetical protein,-,-,- -
+,gene_6,884,2820,3704,-,YP_008060331.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HHTV-2",234,- -
+,gene_7,812,3697,4509,-,YP_008060330.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HHTV-2",125,- -
+4740_ETNP_6_85_revised_scaffold26624_1__lengt,,,,,,,,,,
+,gene_1,1034,70,1104,-,-,hypothetical protein,-,-,- -
+,gene_2,1085,1203,2288,-,-,hypothetical protein,-,-,PF05065.8 Phage_capsid
+,gene_3,383,2300,2683,-,-,hypothetical protein,-,-,- -
+,gene_4,1253,2686,3939,-,-,hypothetical protein,-,-,- -
+,gene_5,1301,3936,5237,-,YP_007379087.1,putative portal,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HSTV-2",51.6,PF04860.7 Phage_portal
+,gene_6,1193,5284,6477,-,YP_007005955.1,putative terminase large subunit,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Bacillus phage BCD7",79,PF03237.10 Terminase_6
+,gene_7,359,6902,7261,-,-,hypothetical protein,-,-,- -
+,gene_8,299,7558,7857,-,-,hypothetical protein,-,-,- -
+,gene_9,155,7860,8015,-,-,hypothetical protein,-,-,- -
+,gene_10-partial,137,8008,8145,-,-,hypothetical protein,-,-,PF02037.22 SAP
+4740_ETNP_6_85_revised_scaffold26674_1__lengt,,,,,,,,,,
+,gene_1-partial,938,1,939,+,YP_008060348.1,putative major capsid protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HHTV-2",65.1,PB008543 Pfam-B_8543
+,gene_2,317,955,1272,+,-,hypothetical protein,-,-,- -
+,gene_3,428,1357,1785,+,-,hypothetical protein,-,-,- -
+,gene_4-partial,792,1909,2701,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_scaffold26703_1__lengt,,,,,,,,,,
+,gene_1,1808,40,1848,-,YP_008059168.1,putative tail tube,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-5",56.2,- -
+,gene_2,437,1897,2334,-,-,hypothetical protein,-,-,- -
+,gene_3-partial,725,2334,3059,-,YP_008059678.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-1",67.4,- -
+4740_ETNP_6_85_revised_scaffold26758_1__lengt,,,,,,,,,,
+,gene_1-partial,80,1,81,+,-,hypothetical protein,-,-,- -
+,gene_2,503,81,584,+,-,hypothetical protein,-,-,- -
+,gene_3,1670,584,2254,+,-,hypothetical protein,-,-,- -
+,gene_4-partial,1668,2264,3932,+,YP_008059588.1,putative ribonucleotide reductase,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-1",317,PF02867.10 Ribonuc_red_lgC
+4740_ETNP_6_85_revised_scaffold26802_2__lengt,,,,,,,,,,
+,gene_1-partial,975,1,976,-,-,hypothetical protein,-,-,PF00535.21 Glycos_transf_2
+,gene_2,1181,961,2142,-,-,hypothetical protein,-,-,- -
+,gene_3,926,2139,3065,-,YP_004324224.1,putative clamp loader subunit,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Synechococcus phage S-SSM7",177,PF00004.24 AAA
+,gene_4,812,3056,3868,-,YP_008083102.1,putative adenine methyltransferase,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HSTV-1",104,PF01555.13 N6_N4_Mtase
+,gene_5,725,3858,4583,-,-,hypothetical protein,-,-,- -
+,gene_6-partial,830,4661,5491,-,YP_004508575.1,putative DNA polymerase,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Synechococcus phage S-CRM01",87.8,PF00136.16 DNA_pol_B
+4740_ETNP_6_85_revised_scaffold26814_1__lengt,,,,,,,,,,
+,gene_1-partial,743,2,745,+,-,hypothetical protein,-,-,- -
+,gene_2,764,908,1672,+,-,hypothetical protein,-,-,- -
+,gene_3,758,1913,2671,+,-,hypothetical protein,-,-,- -
+,gene_4,503,2705,3208,+,-,hypothetical protein,-,-,- -
+,gene_5,1397,3210,4607,+,YP_008059213.1,putative terminase large subunit,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HGTV-1",165,PF03237.10 Terminase_6
+,gene_6-partial,625,4654,5279,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_scaffold26897_1__lengt,,,,,,,,,,
+,gene_1,938,1,939,-,YP_004324752.1,putative clamp loader subunit,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Synechococcus phage S-SSM5",202,PF00004.24 AAA
+,gene_2,764,927,1691,-,YP_008059390.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HGTV-1",90.9,PB001248 Pfam-B_1248
+,gene_3,716,1692,2408,-,-,hypothetical protein,-,-,- -
+,gene_4,2489,2469,4958,-,YP_009008011.1,putative DNA polymerase,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae Tevenvirinae T4likevirus unclassified T4-like viruses Synechococcus phage S-MbCM100",345,PF00136.16 DNA_pol_B
+4740_ETNP_6_85_revised_scaffold26997_1__lengt,,,,,,,,,,
+,gene_1,203,57,260,+,-,hypothetical protein,-,-,- -
+,gene_2,305,432,737,+,-,hypothetical protein,-,-,- -
+,gene_3,167,734,901,+,-,hypothetical protein,-,-,- -
+,gene_4,332,903,1235,+,-,hypothetical protein,-,-,- -
+,gene_5,317,1446,1763,+,-,hypothetical protein,-,-,- -
+,gene_6,266,1684,1950,+,-,hypothetical protein,-,-,- -
+,gene_7,257,1931,2188,+,-,hypothetical protein,-,-,- -
+,gene_8,206,2206,2412,+,-,hypothetical protein,-,-,- -
+,gene_9,371,2412,2783,+,-,hypothetical protein,-,-,PF00011.16 HSP20
+,gene_10,671,2780,3451,+,-,hypothetical protein,-,-,- -
+,gene_11,1493,3531,5024,+,YP_008058518.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HRTV-5",68.2,PB003050 Pfam-B_3050
+,gene_12,314,4978,5292,+,-,hypothetical protein,-,-,PF01176.14 eIF-1a
+,gene_13,317,5286,5603,+,YP_006560914.1,putative nucleotide pyrophosphohydrolase domain protein,"Viruses dsDNA viruses, no RNA stage Caudovirales unclassified Caudovirales Celeribacter phage P12053L",71.6,PF03819.12 MazG
+,gene_14,290,5603,5893,+,-,hypothetical protein,-,-,- -
+,gene_15-partial,1276,5890,7166,+,YP_007016461.1,putative E54,"Viruses dsDNA viruses, no RNA stage Herpesvirales Herpesviridae Betaherpesvirinae Muromegalovirus Murid herpesvirus 8",63.2,PF03104.14 DNA_pol_B_exo1
+4740_ETNP_6_85_revised_scaffold27049_2__lengt,,,,,,,,,,
+,gene_1-partial,291,1,292,-,-,hypothetical protein,-,-,- -
+,gene_2,989,989,1978,+,-,hypothetical protein,-,-,- -
+,gene_3,1757,2002,3759,-,-,hypothetical protein,-,-,- -
+,gene_4,464,3781,4245,-,-,hypothetical protein,-,-,- -
+,gene_5,950,4238,5188,-,-,hypothetical protein,-,-,- -
+,gene_6,2537,5300,7837,-,-,hypothetical protein,-,-,PF13519.1 VWA_2
+,gene_7,740,8049,8789,-,-,hypothetical protein,-,-,- -
+,gene_8,956,8849,9805,-,-,hypothetical protein,-,-,- -
+,gene_9,821,9948,10769,-,-,hypothetical protein,-,-,PF01936.13 NYN
+,gene_10,152,10783,10935,-,-,hypothetical protein,-,-,- -
+,gene_11,404,10983,11387,-,-,hypothetical protein,-,-,- -
+,gene_12,554,11411,11965,-,-,hypothetical protein,-,-,- -
+,gene_13,194,13360,13554,+,-,hypothetical protein,-,-,- -
+,gene_14,992,13700,14692,-,-,hypothetical protein,-,-,PB007459 Pfam-B_7459
+,gene_15,314,14818,15132,-,-,hypothetical protein,-,-,- -
+,gene_16,197,15145,15342,-,-,hypothetical protein,-,-,- -
+,gene_17,629,15396,16025,-,-,hypothetical protein,-,-,PF09152.5 DUF1937
+,gene_18,860,16164,17024,-,-,hypothetical protein,-,-,- -
+,gene_19,1349,17988,19337,-,-,hypothetical protein,-,-,- -
+,gene_20,755,19343,20098,-,YP_007379003.1,putative thymidylate kinase,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HVTV-1",50.1,PF02223.12 Thymidylate_kin
+,gene_21,821,20181,21002,-,-,hypothetical protein,-,-,- -
+,gene_22,377,21029,21406,-,-,hypothetical protein,-,-,- -
+,gene_23,905,21366,22271,-,-,hypothetical protein,-,-,PF03692.10 FliB
+,gene_24,599,22386,22985,-,-,hypothetical protein,-,-,- -
+,gene_25,584,23005,23589,-,YP_006383823.1,putative DNA N-6-adenine-methyltransferase(Dam),Viruses unclassified phages Acinetobacter bacteriophage AP22,115,PF05869.6 Dam
+,gene_26,689,23612,24301,-,-,hypothetical protein,-,-,- -
+,gene_27,1178,24463,25641,+,-,hypothetical protein,-,-,- -
+,gene_28,1502,25645,27147,-,-,hypothetical protein,-,-,- -
+,gene_29,383,27264,27647,-,-,hypothetical protein,-,-,- -
+,gene_30,218,27809,28027,-,-,hypothetical protein,-,-,- -
+,gene_31,422,28073,28495,-,-,hypothetical protein,-,-,PF10544.4 T5orf172
+,gene_32,437,28508,28945,-,-,hypothetical protein,-,-,- -
+,gene_33,527,29365,29892,-,-,hypothetical protein,-,-,- -
+,gene_34,320,29960,30280,-,-,hypothetical protein,-,-,PF00216.16 Bac_DNA_binding
+,gene_35,632,30376,31008,-,-,hypothetical protein,-,-,- -
+,gene_36,338,31040,31378,-,-,hypothetical protein,-,-,- -
+,gene_37,305,31663,31968,-,-,hypothetical protein,-,-,- -
+,gene_38,1268,32010,33278,-,YP_009006476.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Siphoviridae unclassified Siphoviridae Vibrio phage SHOU24",65.5,PF05876.7 Terminase_GpA
+,gene_39,665,33941,34606,-,-,hypothetical protein,-,-,PF05866.6 RusA
+,gene_40,1187,34606,35793,-,-,hypothetical protein,-,-,- -
+,gene_41,1916,35845,37761,-,YP_007349368.1,putative recombination related exonuclease,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Bacillus phage phiAGATE",149,PF13476.1 AAA_23
+,gene_42,878,37814,38692,-,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_scaffold27055_1__lengt,,,,,,,,,,
+,gene_1,443,27,470,+,YP_004322944.1,putative leprecan protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Synechococcus phage S-SM1",118,- -
+,gene_2,599,457,1056,+,YP_007517934.1,putative ferrochelatase,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Pelagibacter phage HTVC008M",196,PB016838 Pfam-B_16838
+,gene_3,614,1053,1667,+,YP_007677399.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Synechococcus phage S-SSM4",56.2,PF13759.1 2OG-FeII_Oxy_5
+,gene_4,539,1654,2193,+,YP_009008176.1,putative 2OG-Fe(II) oxygenase,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae Tevenvirinae T4likevirus unclassified T4-like viruses Synechococcus phage S-MbCM7",85.1,PF13640.1 2OG-FeII_Oxy_3
+,gene_5,185,2523,2708,+,-,hypothetical protein,-,-,- -
+,gene_6,569,2705,3274,+,YP_003097372.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae Tevenvirinae T4likevirus unclassified T4-like viruses Synechococcus phage S-RSM4",90.9,- -
+,gene_7,677,3276,3953,+,YP_717716.1,putative gp49,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae Tevenvirinae T4likevirus unclassified T4-like viruses Synechococcus phage syn9",119,PF08007.7 Cupin_4
+,gene_8,629,3953,4582,+,YP_007675653.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Synechococcus phage S-RIM2 Synechococcus phage S-RIM2 R1_1999",58.9,PF13759.1 2OG-FeII_Oxy_5
+,gene_9,587,4566,5153,+,YP_007674367.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Siphoviridae unclassified Siphoviridae Synechococcus phage S-SKS1",61.2,PF13759.1 2OG-FeII_Oxy_5
+,gene_10,689,5150,5839,+,NP_542571.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halorubrum phage HF2",112,- -
+,gene_11,548,5836,6384,+,YP_009008176.1,putative 2OG-Fe(II) oxygenase,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae Tevenvirinae T4likevirus unclassified T4-like viruses Synechococcus phage S-MbCM7",82.8,PF13640.1 2OG-FeII_Oxy_3
+,gene_12,509,6435,6944,+,YP_214401.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae Tevenvirinae T4likevirus unclassified T4-like viruses Prochlorococcus phage P-SSM2",132,PF13640.1 2OG-FeII_Oxy_3
+,gene_13,548,6945,7493,+,-,hypothetical protein,-,-,PB010827 Pfam-B_10827
+,gene_14,560,7480,8040,-,YP_003097443.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae Tevenvirinae T4likevirus unclassified T4-like viruses Synechococcus phage S-RSM4",73.9,PB018132 Pfam-B_18132
+,gene_15-partial,422,8049,8471,-,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_scaffold27123_1__lengt,,,,,,,,,,
+,gene_1-partial,65,1,66,-,-,hypothetical protein,-,-,- -
+,gene_2,311,365,676,+,-,hypothetical protein,-,-,- -
+,gene_3,206,618,824,+,-,hypothetical protein,-,-,- -
+,gene_4,569,814,1383,+,-,hypothetical protein,-,-,- -
+,gene_5,1400,1334,2734,+,YP_008059213.1,putative terminase large subunit,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HGTV-1",183,PF03237.10 Terminase_6
+,gene_6-partial,449,2769,3218,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_scaffold27123_2__lengt,,,,,,,,,,
+,gene_1-partial,761,3,764,+,NP_542601.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halorubrum phage HF2",67,- -
+,gene_2,290,758,1048,+,-,hypothetical protein,-,-,- -
+,gene_3,875,1167,2042,+,YP_007517403.1,putative scaffold protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Siphoviridae unclassified Siphoviridae Bacillus phage Eoghan",56.6,PF04586.12 Peptidase_U35
+,gene_4,416,2056,2472,+,-,hypothetical protein,-,-,- -
+,gene_5,848,2488,3336,+,-,hypothetical protein,-,-,PF05065.8 Phage_capsid
+,gene_6-partial,282,3399,3681,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_scaffold27135_1__lengt,,,,,,,,,,
+,gene_1-partial,1536,1,1537,-,-,hypothetical protein,-,-,- -
+,gene_2,3350,1541,4891,-,YP_007379024.1,putative prohead protease,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HVTV-1",77.4,PB014984 Pfam-B_14984
+,gene_3,929,4891,5820,-,-,hypothetical protein,-,-,- -
+,gene_4,269,5830,6099,-,-,hypothetical protein,-,-,- -
+,gene_5,323,6108,6431,-,-,hypothetical protein,-,-,- -
+,gene_6,1364,6502,7866,-,YP_008059673.1,putative major capsid protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-1",75.9,- -
+4740_ETNP_6_85_revised_scaffold27170_2__lengt,,,,,,,,,,
+,gene_1-partial,343,1,344,-,-,hypothetical protein,-,-,- -
+,gene_2,926,347,1273,-,YP_008059651.1,putative replication factor C small subunit,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-1",175,PF13177.1 DNA_pol3_delta2
+,gene_3,221,1273,1494,-,-,hypothetical protein,-,-,- -
+,gene_4,251,1497,1748,-,-,hypothetical protein,-,-,- -
+,gene_5,401,1748,2149,-,-,hypothetical protein,-,-,- -
+,gene_6,329,2136,2465,-,-,hypothetical protein,-,-,- -
+,gene_7,458,2473,2931,-,-,hypothetical protein,-,-,- -
+,gene_8,1547,2928,4475,-,YP_293911.1,putative DNA ligase,"Viruses dsDNA viruses, no RNA stage Phycodnaviridae Coccolithovirus Emiliania huxleyi virus 86",147,PF01068.16 DNA_ligase_A_M
+,gene_9,206,4462,4668,-,-,hypothetical protein,-,-,- -
+,gene_10,254,4665,4919,-,-,hypothetical protein,-,-,- -
+,gene_11,227,4912,5139,-,-,hypothetical protein,-,-,- -
+,gene_12,236,5105,5341,-,-,hypothetical protein,-,-,- -
+,gene_13,389,5338,5727,-,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_scaffold27206_1__lengt,,,,,,,,,,
+,gene_1-partial,785,1,786,+,-,hypothetical protein,-,-,- -
+,gene_2,1490,787,2277,+,YP_004324947.1,putative terminase DNA packaging enzyme large subunit,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Prochlorococcus phage P-SSM7",68.9,PF03237.10 Terminase_6
+,gene_3,1313,2325,3638,+,-,hypothetical protein,-,-,- -
+,gene_4,1817,3638,5455,+,YP_007379017.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HVTV-1",200,PF04860.7 Phage_portal
+,gene_5,356,5476,5832,+,-,hypothetical protein,-,-,- -
+,gene_6,371,5844,6215,+,-,hypothetical protein,-,-,- -
+,gene_7,425,6217,6642,+,-,hypothetical protein,-,-,- -
+,gene_8,5369,6658,12027,+,-,hypothetical protein,-,-,- -
+,gene_9,1352,12065,13417,+,YP_007379024.1,putative prohead protease,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HVTV-1",81.3,PF04586.12 Peptidase_U35
+,gene_10,1127,13435,14562,+,YP_007379025.1,putative major capsid protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HVTV-1",176,- -
+,gene_11-partial,398,14597,14995,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_scaffold27226_1__lengt,,,,,,,,,,
+,gene_1-partial,5375,1,5376,-,-,hypothetical protein,-,-,- -
+,gene_2,308,5376,5684,-,-,hypothetical protein,-,-,- -
+,gene_3,1187,5695,6882,-,-,hypothetical protein,-,-,- -
+,gene_4,1847,6888,8735,-,-,hypothetical protein,-,-,- -
+,gene_5,1376,8737,10113,-,YP_009012146.1,putative gp6,"Viruses dsDNA viruses, no RNA stage Caudovirales Siphoviridae unclassified Siphoviridae Mycobacterium phage Patience",50.4,- -
+,gene_6,392,11119,11511,+,-,hypothetical protein,-,-,- -
+,gene_7,392,11987,12379,+,-,hypothetical protein,-,-,- -
+,gene_8,290,12500,12790,+,-,hypothetical protein,-,-,- -
+,gene_9,338,12793,13131,+,-,hypothetical protein,-,-,- -
+,gene_10,230,13131,13361,+,-,hypothetical protein,-,-,- -
+,gene_11,311,13411,13722,+,-,hypothetical protein,-,-,- -
+,gene_12,320,13842,14162,+,-,hypothetical protein,-,-,- -
+,gene_13,944,14265,15209,+,YP_008059103.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HCTV-5",63.9,PF07728.9 AAA_5
+,gene_14,1769,15264,17033,+,-,hypothetical protein,-,-,- -
+,gene_15,431,17046,17477,+,-,hypothetical protein,-,-,- -
+,gene_16,413,17467,17880,+,-,hypothetical protein,-,-,- -
+,gene_17,1031,17880,18911,+,-,hypothetical protein,-,-,- -
+,gene_18,233,18922,19155,+,-,hypothetical protein,-,-,- -
+,gene_19,1922,19263,21185,+,YP_009042691.1,putative DNA replication protein,Viruses unclassified phages Enterococcus phage IME-EFm1,66.2,PF13481.1 AAA_25
+,gene_20,191,21244,21435,+,-,hypothetical protein,-,-,PF12728.2 HTH_17
+,gene_21,320,21432,21752,+,-,hypothetical protein,-,-,- -
+,gene_22,443,22049,22492,+,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_scaffold3144_1__length,,,,,,,,,,
+,gene_1-partial,687,1,688,-,-,hypothetical protein,-,-,- -
+,gene_2,203,693,896,-,-,hypothetical protein,-,-,- -
+,gene_3,365,893,1258,-,-,hypothetical protein,-,-,- -
+,gene_4,353,1251,1604,-,-,hypothetical protein,-,-,- -
+,gene_5,506,1604,2110,-,-,hypothetical protein,-,-,- -
+,gene_6,353,2116,2469,-,YP_009031508.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Bacillus phage Bcp1",97.1,- -
+,gene_7,815,2489,3304,-,YP_008059390.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HGTV-1",81.6,PB001248 Pfam-B_1248
+,gene_8,284,3305,3589,-,-,hypothetical protein,-,-,- -
+,gene_9,404,3589,3993,-,-,hypothetical protein,-,-,- -
+,gene_10,203,4127,4330,-,YP_008126235.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA phages Vibrio phage pYD38-A",52.4,PF14373.1 Imm_superinfect
+,gene_11,1130,4323,5453,-,-,hypothetical protein,-,-,- -
+,gene_12,371,5564,5935,-,-,hypothetical protein,-,-,- -
+,gene_13,428,5935,6363,-,-,hypothetical protein,-,-,- -
+,gene_14,557,6392,6949,-,-,hypothetical protein,-,-,- -
+,gene_15,476,6955,7431,-,-,hypothetical protein,-,-,- -
+,gene_16,881,7447,8328,-,YP_001994542.1,putative gp84,"Viruses dsDNA viruses, no RNA stage Caudovirales Siphoviridae unclassified Siphoviridae Mycobacterium phage KBG",105,PF00145.12 DNA_methylase
+,gene_17,215,8333,8548,-,-,hypothetical protein,-,-,- -
+,gene_18,845,8552,9397,-,YP_008320268.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Podoviridae unclassified Podoviridae Puniceispirillum phage HMO-2011",50.4,PB003147 Pfam-B_3147
+,gene_19,218,9399,9617,-,-,hypothetical protein,-,-,- -
+,gene_20,998,9614,10612,-,YP_009010052.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Siphoviridae unclassified Siphoviridae Mycobacterium phage RhynO",100,- -
+,gene_21,212,10609,10821,-,-,hypothetical protein,-,-,- -
+,gene_22,1316,10821,12137,-,-,hypothetical protein,-,-,- -
+,gene_23-partial,176,12134,12310,-,-,hypothetical protein,-,-,- -
+4740_ETNP_6_85_revised_scaffold581_1__length=,,,,,,,,,,
+,gene_1,539,70,609,+,-,hypothetical protein,-,-,PF13759.1 2OG-FeII_Oxy_5
+,gene_2,473,600,1073,-,YP_004322945.1,putative DNA endonuclease V,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Synechococcus phage S-SM1",105,- -
+,gene_3,224,1070,1294,-,-,hypothetical protein,-,-,- -
+,gene_4,560,1284,1844,-,YP_007517934.1,putative ferrochelatase,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Pelagibacter phage HTVC008M",94,PB016838 Pfam-B_16838
+,gene_5,581,1832,2413,-,YP_009008176.1,putative 2OG-Fe(II) oxygenase,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae Tevenvirinae T4likevirus unclassified T4-like viruses Synechococcus phage S-MbCM7",98.6,PF13640.1 2OG-FeII_Oxy_3
+,gene_6,746,2404,3150,-,NP_861657.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HF1",107,- -
+,gene_7,506,3189,3695,-,-,hypothetical protein,-,-,- -
+,gene_8,668,3695,4363,-,-,hypothetical protein,-,-,- -
+,gene_9,365,4382,4747,-,YP_007674374.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Siphoviridae unclassified Siphoviridae Synechococcus phage S-SKS1",54.7,- -
+4740_ETNP_6_85_revised_scaffold7654_1__length,,,,,,,,,,
+,gene_1-partial,1078,1,1079,-,-,hypothetical protein,-,-,- -
+,gene_2,215,1476,1691,-,-,hypothetical protein,-,-,- -
+,gene_3,293,1678,1971,-,-,hypothetical protein,-,-,- -
+,gene_4,284,1971,2255,-,-,hypothetical protein,-,-,- -
+,gene_5,488,2271,2759,-,-,hypothetical protein,-,-,- -
+,gene_6,665,2768,3433,-,-,hypothetical protein,-,-,- -
+,gene_7-partial,1367,3443,4810,-,YP_008059547.1,hypothetical protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HRTV-4",52,- -
+4740_ETNP_6_85_revised_scaffold8230_2__length,,,,,,,,,,
+,gene_1,728,49,777,-,YP_007006110.1,putative phosphate starvation-inducible protein,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Cyanophage S-TIM5",112,PF02562.11 PhoH
+,gene_2,755,828,1583,+,YP_007378978.1,putative radical SAM family-like protein,"Viruses dsDNA viruses, no RNA stage unclassified dsDNA viruses unclassified archaeal dsDNA viruses Haloviruses Halovirus HVTV-1",139,PF13394.1 Fer4_14
+,gene_3,722,1599,2321,+,-,hypothetical protein,-,-,PF13521.1 AAA_28
+,gene_4,782,2318,3100,+,YP_002225111.1,putative gp234,"Viruses dsDNA viruses, no RNA stage Caudovirales Myoviridae unclassified Myoviridae Mycobacterium phage Myrna",60.1,- -
+,gene_5,422,3090,3512,+,-,hypothetical protein,-,-,- -
+,gene_6,308,3509,3817,+,-,hypothetical protein,-,-,PF06127.6 DUF962
