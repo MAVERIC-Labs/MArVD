@@ -7,7 +7,7 @@
 #    A python script that automates identifying potential archaeal viruses    #
 #    from MetaVir (http://metavir-meb.univ-bpclermont.fr) output.             #
 #                                                                             #
-#    Copyright (C) Benjamin Bolduc                                            #
+#    Copyright (C) Benjamin Bolduc, Dean Vik                                  #
 #                                                                             #
 ###############################################################################
 #                                                                             #
@@ -26,7 +26,7 @@
 #                                                                             #
 ###############################################################################
 
-__author__ = "Ben Bolduc"
+__author__ = ["Ben Bolduc, Dean Vik"]
 __copyright__ = "Copyright 2016"
 __credits__ = ["Ben Bolduc", "Dean Vik"]
 __license__ = "LGPLv3"
